@@ -1,0 +1,11 @@
+# Python 虛擬環境
+.venv/
+
+# Python 快取資料夾
+__pycache__/
+
+# Wi-Fi 及 MQTT 私人設定
+wifi_config.py
+
+# 本機 Python 版本設定
+.python-version
