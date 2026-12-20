@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1760 990" width="1760" height="990" role="img" aria-labelledby="title description">
+<title id="title">圖 3-1　裝置爆炸圖</title><desc id="description">HC-SR04 直接放在桌上，沒有外殼。ESP32-S、RGB LED、MH-FMD 和電阻插在麵包板，透過杜邦線連接。電腦由 Micro-USB 線供電給開發板。</desc>
+<defs><linearGradient id="polished" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#698596"/><stop offset="0.2" stop-color="#C3D3DC"/><stop offset="0.4" stop-color="#F9FEFF"/><stop offset="0.6" stop-color="#B5C6CE"/><stop offset="0.8" stop-color="#E4EEF1"/><stop offset="1" stop-color="#7995A3"/></linearGradient><linearGradient id="shield" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A5B8C3"/><stop offset="0.333" stop-color="#E5EDF1"/><stop offset="0.667" stop-color="#D4E1E6"/><stop offset="1" stop-color="#ACC3CD"/></linearGradient><linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#855826"/><stop offset="0.333" stop-color="#E0AC5B"/><stop offset="0.667" stop-color="#F2CF88"/><stop offset="1" stop-color="#B67528"/></linearGradient><linearGradient id="board" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCFCF9"/><stop offset="0.333" stop-color="#EDF2F4"/><stop offset="0.667" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E7EEF0"/></linearGradient><linearGradient id="plastic" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#738791"/><stop offset="0.25" stop-color="#232E37"/><stop offset="0.5" stop-color="#121F29"/><stop offset="0.75" stop-color="#293E4C"/><stop offset="1" stop-color="#101D25"/></linearGradient><linearGradient id="resistor" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#AD804D"/><stop offset="0.25" stop-color="#E1C393"/><stop offset="0.5" stop-color="#F9E1B5"/><stop offset="0.75" stop-color="#C6A276"/><stop offset="1" stop-color="#AE8653"/></linearGradient><linearGradient id="blueBoard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1464A1"/><stop offset="0.5" stop-color="#0F528B"/><stop offset="1" stop-color="#0A467B"/></linearGradient><linearGradient id="bulb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9CBAC5"/><stop offset="0.25" stop-color="#ECF6F7"/><stop offset="0.5" stop-color="#F9FCFB"/><stop offset="0.75" stop-color="#D4ECEB"/><stop offset="1" stop-color="#90B3BB"/></linearGradient></defs>
+<rect x="0" y="0" width="1760" height="990" rx="0" fill="#FCFDFE"/>
+<rect x="0" y="0" width="1760" height="9" rx="0" fill="#006F70"/>
+<rect x="54" y="37" width="122" height="51" rx="10" fill="#006F70"/>
+<text x="115" y="72" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="25" font-weight="700" text-anchor="middle" data-max="108">圖 3-1</text>
+<text x="200" y="76" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="44" font-weight="700" text-anchor="start">裝置爆炸圖</text>
+<ellipse cx="1406" cy="62" rx="7.4" ry="7.4" fill="#19967C"/>
+<ellipse cx="1429" cy="62" rx="7.4" ry="7.4" fill="#E6AA31"/>
+<ellipse cx="1452" cy="62" rx="7.4" ry="7.4" fill="#CF5E4D"/>
+<text x="1476" y="71" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="29" font-weight="700" text-anchor="start">智慧久坐提醒器</text>
+<path d="M54 111 L1706 111" fill="none" stroke="#CAD9DF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="breadboard" transform="matrix(1 0.04 -0.215 0.778 470 564)">
+<rect x="5" y="35" width="880" height="333" rx="13" fill="#DDE7EB"/>
+<rect x="2" y="22" width="880" height="333" rx="13" fill="#C6D5DC"/>
+<rect x="0" y="17" width="880" height="333" rx="13" fill="#94ADBA" stroke="#93AAB5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="6" width="880" height="334" rx="13" fill="#C0CDD3" stroke="#8FA6B1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="880" height="332" rx="11" fill="url(#board)" stroke="#91A6AF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="2" y="2" width="876" height="57" rx="7" fill="#F5F9FA" stroke="#B9C8CE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 12 L858 12" fill="none" stroke="#DA685F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 49 L858 49" fill="none" stroke="#4375AE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="14" y="19" fill="#B64436" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="17" font-weight="700" text-anchor="middle">+</text>
+<text x="14" y="55" fill="#245B95" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="18" font-weight="700" text-anchor="middle">−</text>
+<text x="866" y="19" fill="#B64436" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="17" font-weight="700" text-anchor="middle">+</text>
+<text x="866" y="55" fill="#245B95" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="18" font-weight="700" text-anchor="middle">−</text>
+<rect x="2" y="272" width="876" height="57" rx="7" fill="#F5F9FA" stroke="#B9C8CE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 282 L858 282" fill="none" stroke="#DA685F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 319 L858 319" fill="none" stroke="#4375AE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="14" y="289" fill="#B64436" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="17" font-weight="700" text-anchor="middle">+</text>
+<text x="14" y="325" fill="#245B95" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="18" font-weight="700" text-anchor="middle">−</text>
+<text x="866" y="289" fill="#B64436" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="17" font-weight="700" text-anchor="middle">+</text>
+<text x="866" y="325" fill="#245B95" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="18" font-weight="700" text-anchor="middle">−</text>
+<rect x="5" y="152" width="870" height="27" rx="5" fill="#A6B9C2" stroke="#849EAB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="6" y="158" width="868" height="20" rx="5" fill="#DDE5E9"/>
+<rect x="7" y="166" width="866" height="10" rx="3" fill="#F6F9FA"/>
+<text x="21.5" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">1</text>
+<text x="21.5" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">1</text>
+<text x="75.5" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">5</text>
+<text x="75.5" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">5</text>
+<text x="143" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">10</text>
+<text x="143" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">10</text>
+<text x="210.5" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">15</text>
+<text x="210.5" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">15</text>
+<text x="278" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">20</text>
+<text x="278" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">20</text>
+<text x="345.5" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">25</text>
+<text x="345.5" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">25</text>
+<text x="413" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">30</text>
+<text x="413" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">30</text>
+<text x="480.5" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">35</text>
+<text x="480.5" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">35</text>
+<text x="548" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">40</text>
+<text x="548" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">40</text>
+<text x="615.5" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">45</text>
+<text x="615.5" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">45</text>
+<text x="683" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">50</text>
+<text x="683" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">50</text>
+<text x="750.5" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">55</text>
+<text x="750.5" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">55</text>
+<text x="818" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">60</text>
+<text x="818" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">60</text>
+<text x="858.5" y="76" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">63</text>
+<text x="858.5" y="265" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">63</text>
+<path d="M18.15 84.1h6.7v6.8h-6.7z M18.15 187.6h6.7v6.8h-6.7z M18.15 97.6h6.7v6.8h-6.7z M18.15 201.1h6.7v6.8h-6.7z M18.15 111.1h6.7v6.8h-6.7z M18.15 214.6h6.7v6.8h-6.7z M18.15 124.6h6.7v6.8h-6.7z M18.15 228.1h6.7v6.8h-6.7z M18.15 138.1h6.7v6.8h-6.7z M18.15 241.6h6.7v6.8h-6.7z M31.65 84.1h6.7v6.8h-6.7z M31.65 187.6h6.7v6.8h-6.7z M31.65 97.6h6.7v6.8h-6.7z M31.65 201.1h6.7v6.8h-6.7z M31.65 111.1h6.7v6.8h-6.7z M31.65 214.6h6.7v6.8h-6.7z M31.65 124.6h6.7v6.8h-6.7z M31.65 228.1h6.7v6.8h-6.7z M31.65 138.1h6.7v6.8h-6.7z M31.65 241.6h6.7v6.8h-6.7z M45.15 84.1h6.7v6.8h-6.7z M45.15 187.6h6.7v6.8h-6.7z M45.15 97.6h6.7v6.8h-6.7z M45.15 201.1h6.7v6.8h-6.7z M45.15 111.1h6.7v6.8h-6.7z M45.15 214.6h6.7v6.8h-6.7z M45.15 124.6h6.7v6.8h-6.7z M45.15 228.1h6.7v6.8h-6.7z M45.15 138.1h6.7v6.8h-6.7z M45.15 241.6h6.7v6.8h-6.7z M58.65 84.1h6.7v6.8h-6.7z M58.65 187.6h6.7v6.8h-6.7z M58.65 97.6h6.7v6.8h-6.7z M58.65 201.1h6.7v6.8h-6.7z M58.65 111.1h6.7v6.8h-6.7z M58.65 214.6h6.7v6.8h-6.7z M58.65 124.6h6.7v6.8h-6.7z M58.65 228.1h6.7v6.8h-6.7z M58.65 138.1h6.7v6.8h-6.7z M58.65 241.6h6.7v6.8h-6.7z M72.15 84.1h6.7v6.8h-6.7z M72.15 187.6h6.7v6.8h-6.7z M72.15 97.6h6.7v6.8h-6.7z M72.15 201.1h6.7v6.8h-6.7z M72.15 111.1h6.7v6.8h-6.7z M72.15 214.6h6.7v6.8h-6.7z M72.15 124.6h6.7v6.8h-6.7z M72.15 228.1h6.7v6.8h-6.7z M72.15 138.1h6.7v6.8h-6.7z M72.15 241.6h6.7v6.8h-6.7z M85.65 84.1h6.7v6.8h-6.7z M85.65 187.6h6.7v6.8h-6.7z M85.65 97.6h6.7v6.8h-6.7z M85.65 201.1h6.7v6.8h-6.7z M85.65 111.1h6.7v6.8h-6.7z M85.65 214.6h6.7v6.8h-6.7z M85.65 124.6h6.7v6.8h-6.7z M85.65 228.1h6.7v6.8h-6.7z M85.65 138.1h6.7v6.8h-6.7z M85.65 241.6h6.7v6.8h-6.7z M99.15 84.1h6.7v6.8h-6.7z M99.15 187.6h6.7v6.8h-6.7z M99.15 97.6h6.7v6.8h-6.7z M99.15 201.1h6.7v6.8h-6.7z M99.15 111.1h6.7v6.8h-6.7z M99.15 214.6h6.7v6.8h-6.7z M99.15 124.6h6.7v6.8h-6.7z M99.15 228.1h6.7v6.8h-6.7z M99.15 138.1h6.7v6.8h-6.7z M99.15 241.6h6.7v6.8h-6.7z M112.65 84.1h6.7v6.8h-6.7z M112.65 187.6h6.7v6.8h-6.7z M112.65 97.6h6.7v6.8h-6.7z M112.65 201.1h6.7v6.8h-6.7z M112.65 111.1h6.7v6.8h-6.7z M112.65 214.6h6.7v6.8h-6.7z M112.65 124.6h6.7v6.8h-6.7z M112.65 228.1h6.7v6.8h-6.7z M112.65 138.1h6.7v6.8h-6.7z M112.65 241.6h6.7v6.8h-6.7z M126.15 84.1h6.7v6.8h-6.7z M126.15 187.6h6.7v6.8h-6.7z M126.15 97.6h6.7v6.8h-6.7z M126.15 201.1h6.7v6.8h-6.7z M126.15 111.1h6.7v6.8h-6.7z M126.15 214.6h6.7v6.8h-6.7z M126.15 124.6h6.7v6.8h-6.7z M126.15 228.1h6.7v6.8h-6.7z M126.15 138.1h6.7v6.8h-6.7z M126.15 241.6h6.7v6.8h-6.7z M139.65 84.1h6.7v6.8h-6.7z M139.65 187.6h6.7v6.8h-6.7z M139.65 97.6h6.7v6.8h-6.7z M139.65 201.1h6.7v6.8h-6.7z M139.65 111.1h6.7v6.8h-6.7z M139.65 214.6h6.7v6.8h-6.7z M139.65 124.6h6.7v6.8h-6.7z M139.65 228.1h6.7v6.8h-6.7z M139.65 138.1h6.7v6.8h-6.7z M139.65 241.6h6.7v6.8h-6.7z M153.15 84.1h6.7v6.8h-6.7z M153.15 187.6h6.7v6.8h-6.7z M153.15 97.6h6.7v6.8h-6.7z M153.15 201.1h6.7v6.8h-6.7z M153.15 111.1h6.7v6.8h-6.7z M153.15 214.6h6.7v6.8h-6.7z M153.15 124.6h6.7v6.8h-6.7z M153.15 228.1h6.7v6.8h-6.7z M153.15 138.1h6.7v6.8h-6.7z M153.15 241.6h6.7v6.8h-6.7z M166.65 84.1h6.7v6.8h-6.7z M166.65 187.6h6.7v6.8h-6.7z M166.65 97.6h6.7v6.8h-6.7z M166.65 201.1h6.7v6.8h-6.7z M166.65 111.1h6.7v6.8h-6.7z M166.65 214.6h6.7v6.8h-6.7z M166.65 124.6h6.7v6.8h-6.7z M166.65 228.1h6.7v6.8h-6.7z M166.65 138.1h6.7v6.8h-6.7z M166.65 241.6h6.7v6.8h-6.7z M180.15 84.1h6.7v6.8h-6.7z M180.15 187.6h6.7v6.8h-6.7z M180.15 97.6h6.7v6.8h-6.7z M180.15 201.1h6.7v6.8h-6.7z M180.15 111.1h6.7v6.8h-6.7z M180.15 214.6h6.7v6.8h-6.7z M180.15 124.6h6.7v6.8h-6.7z M180.15 228.1h6.7v6.8h-6.7z M180.15 138.1h6.7v6.8h-6.7z M180.15 241.6h6.7v6.8h-6.7z M193.65 84.1h6.7v6.8h-6.7z M193.65 187.6h6.7v6.8h-6.7z M193.65 97.6h6.7v6.8h-6.7z M193.65 201.1h6.7v6.8h-6.7z M193.65 111.1h6.7v6.8h-6.7z M193.65 214.6h6.7v6.8h-6.7z M193.65 124.6h6.7v6.8h-6.7z M193.65 228.1h6.7v6.8h-6.7z M193.65 138.1h6.7v6.8h-6.7z M193.65 241.6h6.7v6.8h-6.7z M207.15 84.1h6.7v6.8h-6.7z M207.15 187.6h6.7v6.8h-6.7z M207.15 97.6h6.7v6.8h-6.7z M207.15 201.1h6.7v6.8h-6.7z M207.15 111.1h6.7v6.8h-6.7z M207.15 214.6h6.7v6.8h-6.7z M207.15 124.6h6.7v6.8h-6.7z M207.15 228.1h6.7v6.8h-6.7z M207.15 138.1h6.7v6.8h-6.7z M207.15 241.6h6.7v6.8h-6.7z M220.65 84.1h6.7v6.8h-6.7z M220.65 187.6h6.7v6.8h-6.7z M220.65 97.6h6.7v6.8h-6.7z M220.65 201.1h6.7v6.8h-6.7z M220.65 111.1h6.7v6.8h-6.7z M220.65 214.6h6.7v6.8h-6.7z M220.65 124.6h6.7v6.8h-6.7z M220.65 228.1h6.7v6.8h-6.7z M220.65 138.1h6.7v6.8h-6.7z M220.65 241.6h6.7v6.8h-6.7z M234.15 84.1h6.7v6.8h-6.7z M234.15 187.6h6.7v6.8h-6.7z M234.15 97.6h6.7v6.8h-6.7z M234.15 201.1h6.7v6.8h-6.7z M234.15 111.1h6.7v6.8h-6.7z M234.15 214.6h6.7v6.8h-6.7z M234.15 124.6h6.7v6.8h-6.7z M234.15 228.1h6.7v6.8h-6.7z M234.15 138.1h6.7v6.8h-6.7z M234.15 241.6h6.7v6.8h-6.7z M247.65 84.1h6.7v6.8h-6.7z M247.65 187.6h6.7v6.8h-6.7z M247.65 97.6h6.7v6.8h-6.7z M247.65 201.1h6.7v6.8h-6.7z M247.65 111.1h6.7v6.8h-6.7z M247.65 214.6h6.7v6.8h-6.7z M247.65 124.6h6.7v6.8h-6.7z M247.65 228.1h6.7v6.8h-6.7z M247.65 138.1h6.7v6.8h-6.7z M247.65 241.6h6.7v6.8h-6.7z M261.15 84.1h6.7v6.8h-6.7z M261.15 187.6h6.7v6.8h-6.7z M261.15 97.6h6.7v6.8h-6.7z M261.15 201.1h6.7v6.8h-6.7z M261.15 111.1h6.7v6.8h-6.7z M261.15 214.6h6.7v6.8h-6.7z M261.15 124.6h6.7v6.8h-6.7z M261.15 228.1h6.7v6.8h-6.7z M261.15 138.1h6.7v6.8h-6.7z M261.15 241.6h6.7v6.8h-6.7z M274.65 84.1h6.7v6.8h-6.7z M274.65 187.6h6.7v6.8h-6.7z M274.65 97.6h6.7v6.8h-6.7z M274.65 201.1h6.7v6.8h-6.7z M274.65 111.1h6.7v6.8h-6.7z M274.65 214.6h6.7v6.8h-6.7z M274.65 124.6h6.7v6.8h-6.7z M274.65 228.1h6.7v6.8h-6.7z M274.65 138.1h6.7v6.8h-6.7z M274.65 241.6h6.7v6.8h-6.7z M288.15 84.1h6.7v6.8h-6.7z M288.15 187.6h6.7v6.8h-6.7z M288.15 97.6h6.7v6.8h-6.7z M288.15 201.1h6.7v6.8h-6.7z M288.15 111.1h6.7v6.8h-6.7z M288.15 214.6h6.7v6.8h-6.7z M288.15 124.6h6.7v6.8h-6.7z M288.15 228.1h6.7v6.8h-6.7z M288.15 138.1h6.7v6.8h-6.7z M288.15 241.6h6.7v6.8h-6.7z M301.65 84.1h6.7v6.8h-6.7z M301.65 187.6h6.7v6.8h-6.7z M301.65 97.6h6.7v6.8h-6.7z M301.65 201.1h6.7v6.8h-6.7z M301.65 111.1h6.7v6.8h-6.7z M301.65 214.6h6.7v6.8h-6.7z M301.65 124.6h6.7v6.8h-6.7z M301.65 228.1h6.7v6.8h-6.7z M301.65 138.1h6.7v6.8h-6.7z M301.65 241.6h6.7v6.8h-6.7z M315.15 84.1h6.7v6.8h-6.7z M315.15 187.6h6.7v6.8h-6.7z M315.15 97.6h6.7v6.8h-6.7z M315.15 201.1h6.7v6.8h-6.7z M315.15 111.1h6.7v6.8h-6.7z M315.15 214.6h6.7v6.8h-6.7z M315.15 124.6h6.7v6.8h-6.7z M315.15 228.1h6.7v6.8h-6.7z M315.15 138.1h6.7v6.8h-6.7z M315.15 241.6h6.7v6.8h-6.7z M328.65 84.1h6.7v6.8h-6.7z M328.65 187.6h6.7v6.8h-6.7z M328.65 97.6h6.7v6.8h-6.7z M328.65 201.1h6.7v6.8h-6.7z M328.65 111.1h6.7v6.8h-6.7z M328.65 214.6h6.7v6.8h-6.7z M328.65 124.6h6.7v6.8h-6.7z M328.65 228.1h6.7v6.8h-6.7z M328.65 138.1h6.7v6.8h-6.7z M328.65 241.6h6.7v6.8h-6.7z M342.15 84.1h6.7v6.8h-6.7z M342.15 187.6h6.7v6.8h-6.7z M342.15 97.6h6.7v6.8h-6.7z M342.15 201.1h6.7v6.8h-6.7z M342.15 111.1h6.7v6.8h-6.7z M342.15 214.6h6.7v6.8h-6.7z M342.15 124.6h6.7v6.8h-6.7z M342.15 228.1h6.7v6.8h-6.7z M342.15 138.1h6.7v6.8h-6.7z M342.15 241.6h6.7v6.8h-6.7z M355.65 84.1h6.7v6.8h-6.7z M355.65 187.6h6.7v6.8h-6.7z M355.65 97.6h6.7v6.8h-6.7z M355.65 201.1h6.7v6.8h-6.7z M355.65 111.1h6.7v6.8h-6.7z M355.65 214.6h6.7v6.8h-6.7z M355.65 124.6h6.7v6.8h-6.7z M355.65 228.1h6.7v6.8h-6.7z M355.65 138.1h6.7v6.8h-6.7z M355.65 241.6h6.7v6.8h-6.7z M369.15 84.1h6.7v6.8h-6.7z M369.15 187.6h6.7v6.8h-6.7z M369.15 97.6h6.7v6.8h-6.7z M369.15 201.1h6.7v6.8h-6.7z M369.15 111.1h6.7v6.8h-6.7z M369.15 214.6h6.7v6.8h-6.7z M369.15 124.6h6.7v6.8h-6.7z M369.15 228.1h6.7v6.8h-6.7z M369.15 138.1h6.7v6.8h-6.7z M369.15 241.6h6.7v6.8h-6.7z M382.65 84.1h6.7v6.8h-6.7z M382.65 187.6h6.7v6.8h-6.7z M382.65 97.6h6.7v6.8h-6.7z M382.65 201.1h6.7v6.8h-6.7z M382.65 111.1h6.7v6.8h-6.7z M382.65 214.6h6.7v6.8h-6.7z M382.65 124.6h6.7v6.8h-6.7z M382.65 228.1h6.7v6.8h-6.7z M382.65 138.1h6.7v6.8h-6.7z M382.65 241.6h6.7v6.8h-6.7z M396.15 84.1h6.7v6.8h-6.7z M396.15 187.6h6.7v6.8h-6.7z M396.15 97.6h6.7v6.8h-6.7z M396.15 201.1h6.7v6.8h-6.7z M396.15 111.1h6.7v6.8h-6.7z M396.15 214.6h6.7v6.8h-6.7z M396.15 124.6h6.7v6.8h-6.7z M396.15 228.1h6.7v6.8h-6.7z M396.15 138.1h6.7v6.8h-6.7z M396.15 241.6h6.7v6.8h-6.7z M409.65 84.1h6.7v6.8h-6.7z M409.65 187.6h6.7v6.8h-6.7z M409.65 97.6h6.7v6.8h-6.7z M409.65 201.1h6.7v6.8h-6.7z M409.65 111.1h6.7v6.8h-6.7z M409.65 214.6h6.7v6.8h-6.7z M409.65 124.6h6.7v6.8h-6.7z M409.65 228.1h6.7v6.8h-6.7z M409.65 138.1h6.7v6.8h-6.7z M409.65 241.6h6.7v6.8h-6.7z M423.15 84.1h6.7v6.8h-6.7z M423.15 187.6h6.7v6.8h-6.7z M423.15 97.6h6.7v6.8h-6.7z M423.15 201.1h6.7v6.8h-6.7z M423.15 111.1h6.7v6.8h-6.7z M423.15 214.6h6.7v6.8h-6.7z M423.15 124.6h6.7v6.8h-6.7z M423.15 228.1h6.7v6.8h-6.7z M423.15 138.1h6.7v6.8h-6.7z M423.15 241.6h6.7v6.8h-6.7z M436.65 84.1h6.7v6.8h-6.7z M436.65 187.6h6.7v6.8h-6.7z M436.65 97.6h6.7v6.8h-6.7z M436.65 201.1h6.7v6.8h-6.7z M436.65 111.1h6.7v6.8h-6.7z M436.65 214.6h6.7v6.8h-6.7z M436.65 124.6h6.7v6.8h-6.7z M436.65 228.1h6.7v6.8h-6.7z M436.65 138.1h6.7v6.8h-6.7z M436.65 241.6h6.7v6.8h-6.7z M450.15 84.1h6.7v6.8h-6.7z M450.15 187.6h6.7v6.8h-6.7z M450.15 97.6h6.7v6.8h-6.7z M450.15 201.1h6.7v6.8h-6.7z M450.15 111.1h6.7v6.8h-6.7z M450.15 214.6h6.7v6.8h-6.7z M450.15 124.6h6.7v6.8h-6.7z M450.15 228.1h6.7v6.8h-6.7z M450.15 138.1h6.7v6.8h-6.7z M450.15 241.6h6.7v6.8h-6.7z M463.65 84.1h6.7v6.8h-6.7z M463.65 187.6h6.7v6.8h-6.7z M463.65 97.6h6.7v6.8h-6.7z M463.65 201.1h6.7v6.8h-6.7z M463.65 111.1h6.7v6.8h-6.7z M463.65 214.6h6.7v6.8h-6.7z M463.65 124.6h6.7v6.8h-6.7z M463.65 228.1h6.7v6.8h-6.7z M463.65 138.1h6.7v6.8h-6.7z M463.65 241.6h6.7v6.8h-6.7z M477.15 84.1h6.7v6.8h-6.7z M477.15 187.6h6.7v6.8h-6.7z M477.15 97.6h6.7v6.8h-6.7z M477.15 201.1h6.7v6.8h-6.7z M477.15 111.1h6.7v6.8h-6.7z M477.15 214.6h6.7v6.8h-6.7z M477.15 124.6h6.7v6.8h-6.7z M477.15 228.1h6.7v6.8h-6.7z M477.15 138.1h6.7v6.8h-6.7z M477.15 241.6h6.7v6.8h-6.7z M490.65 84.1h6.7v6.8h-6.7z M490.65 187.6h6.7v6.8h-6.7z M490.65 97.6h6.7v6.8h-6.7z M490.65 201.1h6.7v6.8h-6.7z M490.65 111.1h6.7v6.8h-6.7z M490.65 214.6h6.7v6.8h-6.7z M490.65 124.6h6.7v6.8h-6.7z M490.65 228.1h6.7v6.8h-6.7z M490.65 138.1h6.7v6.8h-6.7z M490.65 241.6h6.7v6.8h-6.7z M504.15 84.1h6.7v6.8h-6.7z M504.15 187.6h6.7v6.8h-6.7z M504.15 97.6h6.7v6.8h-6.7z M504.15 201.1h6.7v6.8h-6.7z M504.15 111.1h6.7v6.8h-6.7z M504.15 214.6h6.7v6.8h-6.7z M504.15 124.6h6.7v6.8h-6.7z M504.15 228.1h6.7v6.8h-6.7z M504.15 138.1h6.7v6.8h-6.7z M504.15 241.6h6.7v6.8h-6.7z M517.65 84.1h6.7v6.8h-6.7z M517.65 187.6h6.7v6.8h-6.7z M517.65 97.6h6.7v6.8h-6.7z M517.65 201.1h6.7v6.8h-6.7z M517.65 111.1h6.7v6.8h-6.7z M517.65 214.6h6.7v6.8h-6.7z M517.65 124.6h6.7v6.8h-6.7z M517.65 228.1h6.7v6.8h-6.7z M517.65 138.1h6.7v6.8h-6.7z M517.65 241.6h6.7v6.8h-6.7z M531.15 84.1h6.7v6.8h-6.7z M531.15 187.6h6.7v6.8h-6.7z M531.15 97.6h6.7v6.8h-6.7z M531.15 201.1h6.7v6.8h-6.7z M531.15 111.1h6.7v6.8h-6.7z M531.15 214.6h6.7v6.8h-6.7z M531.15 124.6h6.7v6.8h-6.7z M531.15 228.1h6.7v6.8h-6.7z M531.15 138.1h6.7v6.8h-6.7z M531.15 241.6h6.7v6.8h-6.7z M544.65 84.1h6.7v6.8h-6.7z M544.65 187.6h6.7v6.8h-6.7z M544.65 97.6h6.7v6.8h-6.7z M544.65 201.1h6.7v6.8h-6.7z M544.65 111.1h6.7v6.8h-6.7z M544.65 214.6h6.7v6.8h-6.7z M544.65 124.6h6.7v6.8h-6.7z M544.65 228.1h6.7v6.8h-6.7z M544.65 138.1h6.7v6.8h-6.7z M544.65 241.6h6.7v6.8h-6.7z M558.15 84.1h6.7v6.8h-6.7z M558.15 187.6h6.7v6.8h-6.7z M558.15 97.6h6.7v6.8h-6.7z M558.15 201.1h6.7v6.8h-6.7z M558.15 111.1h6.7v6.8h-6.7z M558.15 214.6h6.7v6.8h-6.7z M558.15 124.6h6.7v6.8h-6.7z M558.15 228.1h6.7v6.8h-6.7z M558.15 138.1h6.7v6.8h-6.7z M558.15 241.6h6.7v6.8h-6.7z M571.65 84.1h6.7v6.8h-6.7z M571.65 187.6h6.7v6.8h-6.7z M571.65 97.6h6.7v6.8h-6.7z M571.65 201.1h6.7v6.8h-6.7z M571.65 111.1h6.7v6.8h-6.7z M571.65 214.6h6.7v6.8h-6.7z M571.65 124.6h6.7v6.8h-6.7z M571.65 228.1h6.7v6.8h-6.7z M571.65 138.1h6.7v6.8h-6.7z M571.65 241.6h6.7v6.8h-6.7z M585.15 84.1h6.7v6.8h-6.7z M585.15 187.6h6.7v6.8h-6.7z M585.15 97.6h6.7v6.8h-6.7z M585.15 201.1h6.7v6.8h-6.7z M585.15 111.1h6.7v6.8h-6.7z M585.15 214.6h6.7v6.8h-6.7z M585.15 124.6h6.7v6.8h-6.7z M585.15 228.1h6.7v6.8h-6.7z M585.15 138.1h6.7v6.8h-6.7z M585.15 241.6h6.7v6.8h-6.7z M598.65 84.1h6.7v6.8h-6.7z M598.65 187.6h6.7v6.8h-6.7z M598.65 97.6h6.7v6.8h-6.7z M598.65 201.1h6.7v6.8h-6.7z M598.65 111.1h6.7v6.8h-6.7z M598.65 214.6h6.7v6.8h-6.7z M598.65 124.6h6.7v6.8h-6.7z M598.65 228.1h6.7v6.8h-6.7z M598.65 138.1h6.7v6.8h-6.7z M598.65 241.6h6.7v6.8h-6.7z M612.15 84.1h6.7v6.8h-6.7z M612.15 187.6h6.7v6.8h-6.7z M612.15 97.6h6.7v6.8h-6.7z M612.15 201.1h6.7v6.8h-6.7z M612.15 111.1h6.7v6.8h-6.7z M612.15 214.6h6.7v6.8h-6.7z M612.15 124.6h6.7v6.8h-6.7z M612.15 228.1h6.7v6.8h-6.7z M612.15 138.1h6.7v6.8h-6.7z M612.15 241.6h6.7v6.8h-6.7z M625.65 84.1h6.7v6.8h-6.7z M625.65 187.6h6.7v6.8h-6.7z M625.65 97.6h6.7v6.8h-6.7z M625.65 201.1h6.7v6.8h-6.7z M625.65 111.1h6.7v6.8h-6.7z M625.65 214.6h6.7v6.8h-6.7z M625.65 124.6h6.7v6.8h-6.7z M625.65 228.1h6.7v6.8h-6.7z M625.65 138.1h6.7v6.8h-6.7z M625.65 241.6h6.7v6.8h-6.7z M639.15 84.1h6.7v6.8h-6.7z M639.15 187.6h6.7v6.8h-6.7z M639.15 97.6h6.7v6.8h-6.7z M639.15 201.1h6.7v6.8h-6.7z M639.15 111.1h6.7v6.8h-6.7z M639.15 214.6h6.7v6.8h-6.7z M639.15 124.6h6.7v6.8h-6.7z M639.15 228.1h6.7v6.8h-6.7z M639.15 138.1h6.7v6.8h-6.7z M639.15 241.6h6.7v6.8h-6.7z M652.65 84.1h6.7v6.8h-6.7z M652.65 187.6h6.7v6.8h-6.7z M652.65 97.6h6.7v6.8h-6.7z M652.65 201.1h6.7v6.8h-6.7z M652.65 111.1h6.7v6.8h-6.7z M652.65 214.6h6.7v6.8h-6.7z M652.65 124.6h6.7v6.8h-6.7z M652.65 228.1h6.7v6.8h-6.7z M652.65 138.1h6.7v6.8h-6.7z M652.65 241.6h6.7v6.8h-6.7z M666.15 84.1h6.7v6.8h-6.7z M666.15 187.6h6.7v6.8h-6.7z M666.15 97.6h6.7v6.8h-6.7z M666.15 201.1h6.7v6.8h-6.7z M666.15 111.1h6.7v6.8h-6.7z M666.15 214.6h6.7v6.8h-6.7z M666.15 124.6h6.7v6.8h-6.7z M666.15 228.1h6.7v6.8h-6.7z M666.15 138.1h6.7v6.8h-6.7z M666.15 241.6h6.7v6.8h-6.7z M679.65 84.1h6.7v6.8h-6.7z M679.65 187.6h6.7v6.8h-6.7z M679.65 97.6h6.7v6.8h-6.7z M679.65 201.1h6.7v6.8h-6.7z M679.65 111.1h6.7v6.8h-6.7z M679.65 214.6h6.7v6.8h-6.7z M679.65 124.6h6.7v6.8h-6.7z M679.65 228.1h6.7v6.8h-6.7z M679.65 138.1h6.7v6.8h-6.7z M679.65 241.6h6.7v6.8h-6.7z M693.15 84.1h6.7v6.8h-6.7z M693.15 187.6h6.7v6.8h-6.7z M693.15 97.6h6.7v6.8h-6.7z M693.15 201.1h6.7v6.8h-6.7z M693.15 111.1h6.7v6.8h-6.7z M693.15 214.6h6.7v6.8h-6.7z M693.15 124.6h6.7v6.8h-6.7z M693.15 228.1h6.7v6.8h-6.7z M693.15 138.1h6.7v6.8h-6.7z M693.15 241.6h6.7v6.8h-6.7z M706.65 84.1h6.7v6.8h-6.7z M706.65 187.6h6.7v6.8h-6.7z M706.65 97.6h6.7v6.8h-6.7z M706.65 201.1h6.7v6.8h-6.7z M706.65 111.1h6.7v6.8h-6.7z M706.65 214.6h6.7v6.8h-6.7z M706.65 124.6h6.7v6.8h-6.7z M706.65 228.1h6.7v6.8h-6.7z M706.65 138.1h6.7v6.8h-6.7z M706.65 241.6h6.7v6.8h-6.7z M720.15 84.1h6.7v6.8h-6.7z M720.15 187.6h6.7v6.8h-6.7z M720.15 97.6h6.7v6.8h-6.7z M720.15 201.1h6.7v6.8h-6.7z M720.15 111.1h6.7v6.8h-6.7z M720.15 214.6h6.7v6.8h-6.7z M720.15 124.6h6.7v6.8h-6.7z M720.15 228.1h6.7v6.8h-6.7z M720.15 138.1h6.7v6.8h-6.7z M720.15 241.6h6.7v6.8h-6.7z M733.65 84.1h6.7v6.8h-6.7z M733.65 187.6h6.7v6.8h-6.7z M733.65 97.6h6.7v6.8h-6.7z M733.65 201.1h6.7v6.8h-6.7z M733.65 111.1h6.7v6.8h-6.7z M733.65 214.6h6.7v6.8h-6.7z M733.65 124.6h6.7v6.8h-6.7z M733.65 228.1h6.7v6.8h-6.7z M733.65 138.1h6.7v6.8h-6.7z M733.65 241.6h6.7v6.8h-6.7z M747.15 84.1h6.7v6.8h-6.7z M747.15 187.6h6.7v6.8h-6.7z M747.15 97.6h6.7v6.8h-6.7z M747.15 201.1h6.7v6.8h-6.7z M747.15 111.1h6.7v6.8h-6.7z M747.15 214.6h6.7v6.8h-6.7z M747.15 124.6h6.7v6.8h-6.7z M747.15 228.1h6.7v6.8h-6.7z M747.15 138.1h6.7v6.8h-6.7z M747.15 241.6h6.7v6.8h-6.7z M760.65 84.1h6.7v6.8h-6.7z M760.65 187.6h6.7v6.8h-6.7z M760.65 97.6h6.7v6.8h-6.7z M760.65 201.1h6.7v6.8h-6.7z M760.65 111.1h6.7v6.8h-6.7z M760.65 214.6h6.7v6.8h-6.7z M760.65 124.6h6.7v6.8h-6.7z M760.65 228.1h6.7v6.8h-6.7z M760.65 138.1h6.7v6.8h-6.7z M760.65 241.6h6.7v6.8h-6.7z M774.15 84.1h6.7v6.8h-6.7z M774.15 187.6h6.7v6.8h-6.7z M774.15 97.6h6.7v6.8h-6.7z M774.15 201.1h6.7v6.8h-6.7z M774.15 111.1h6.7v6.8h-6.7z M774.15 214.6h6.7v6.8h-6.7z M774.15 124.6h6.7v6.8h-6.7z M774.15 228.1h6.7v6.8h-6.7z M774.15 138.1h6.7v6.8h-6.7z M774.15 241.6h6.7v6.8h-6.7z M787.65 84.1h6.7v6.8h-6.7z M787.65 187.6h6.7v6.8h-6.7z M787.65 97.6h6.7v6.8h-6.7z M787.65 201.1h6.7v6.8h-6.7z M787.65 111.1h6.7v6.8h-6.7z M787.65 214.6h6.7v6.8h-6.7z M787.65 124.6h6.7v6.8h-6.7z M787.65 228.1h6.7v6.8h-6.7z M787.65 138.1h6.7v6.8h-6.7z M787.65 241.6h6.7v6.8h-6.7z M801.15 84.1h6.7v6.8h-6.7z M801.15 187.6h6.7v6.8h-6.7z M801.15 97.6h6.7v6.8h-6.7z M801.15 201.1h6.7v6.8h-6.7z M801.15 111.1h6.7v6.8h-6.7z M801.15 214.6h6.7v6.8h-6.7z M801.15 124.6h6.7v6.8h-6.7z M801.15 228.1h6.7v6.8h-6.7z M801.15 138.1h6.7v6.8h-6.7z M801.15 241.6h6.7v6.8h-6.7z M814.65 84.1h6.7v6.8h-6.7z M814.65 187.6h6.7v6.8h-6.7z M814.65 97.6h6.7v6.8h-6.7z M814.65 201.1h6.7v6.8h-6.7z M814.65 111.1h6.7v6.8h-6.7z M814.65 214.6h6.7v6.8h-6.7z M814.65 124.6h6.7v6.8h-6.7z M814.65 228.1h6.7v6.8h-6.7z M814.65 138.1h6.7v6.8h-6.7z M814.65 241.6h6.7v6.8h-6.7z M828.15 84.1h6.7v6.8h-6.7z M828.15 187.6h6.7v6.8h-6.7z M828.15 97.6h6.7v6.8h-6.7z M828.15 201.1h6.7v6.8h-6.7z M828.15 111.1h6.7v6.8h-6.7z M828.15 214.6h6.7v6.8h-6.7z M828.15 124.6h6.7v6.8h-6.7z M828.15 228.1h6.7v6.8h-6.7z M828.15 138.1h6.7v6.8h-6.7z M828.15 241.6h6.7v6.8h-6.7z M841.65 84.1h6.7v6.8h-6.7z M841.65 187.6h6.7v6.8h-6.7z M841.65 97.6h6.7v6.8h-6.7z M841.65 201.1h6.7v6.8h-6.7z M841.65 111.1h6.7v6.8h-6.7z M841.65 214.6h6.7v6.8h-6.7z M841.65 124.6h6.7v6.8h-6.7z M841.65 228.1h6.7v6.8h-6.7z M841.65 138.1h6.7v6.8h-6.7z M841.65 241.6h6.7v6.8h-6.7z M855.15 84.1h6.7v6.8h-6.7z M855.15 187.6h6.7v6.8h-6.7z M855.15 97.6h6.7v6.8h-6.7z M855.15 201.1h6.7v6.8h-6.7z M855.15 111.1h6.7v6.8h-6.7z M855.15 214.6h6.7v6.8h-6.7z M855.15 124.6h6.7v6.8h-6.7z M855.15 228.1h6.7v6.8h-6.7z M855.15 138.1h6.7v6.8h-6.7z M855.15 241.6h6.7v6.8h-6.7z M38.65 20.1h6.7v6.8h-6.7z M38.65 33.6h6.7v6.8h-6.7z M38.65 290.1h6.7v6.8h-6.7z M38.65 303.6h6.7v6.8h-6.7z M52.15 20.1h6.7v6.8h-6.7z M52.15 33.6h6.7v6.8h-6.7z M52.15 290.1h6.7v6.8h-6.7z M52.15 303.6h6.7v6.8h-6.7z M65.65 20.1h6.7v6.8h-6.7z M65.65 33.6h6.7v6.8h-6.7z M65.65 290.1h6.7v6.8h-6.7z M65.65 303.6h6.7v6.8h-6.7z M79.15 20.1h6.7v6.8h-6.7z M79.15 33.6h6.7v6.8h-6.7z M79.15 290.1h6.7v6.8h-6.7z M79.15 303.6h6.7v6.8h-6.7z M92.65 20.1h6.7v6.8h-6.7z M92.65 33.6h6.7v6.8h-6.7z M92.65 290.1h6.7v6.8h-6.7z M92.65 303.6h6.7v6.8h-6.7z M119.65 20.1h6.7v6.8h-6.7z M119.65 33.6h6.7v6.8h-6.7z M119.65 290.1h6.7v6.8h-6.7z M119.65 303.6h6.7v6.8h-6.7z M133.15 20.1h6.7v6.8h-6.7z M133.15 33.6h6.7v6.8h-6.7z M133.15 290.1h6.7v6.8h-6.7z M133.15 303.6h6.7v6.8h-6.7z M146.65 20.1h6.7v6.8h-6.7z M146.65 33.6h6.7v6.8h-6.7z M146.65 290.1h6.7v6.8h-6.7z M146.65 303.6h6.7v6.8h-6.7z M160.15 20.1h6.7v6.8h-6.7z M160.15 33.6h6.7v6.8h-6.7z M160.15 290.1h6.7v6.8h-6.7z M160.15 303.6h6.7v6.8h-6.7z M173.65 20.1h6.7v6.8h-6.7z M173.65 33.6h6.7v6.8h-6.7z M173.65 290.1h6.7v6.8h-6.7z M173.65 303.6h6.7v6.8h-6.7z M200.65 20.1h6.7v6.8h-6.7z M200.65 33.6h6.7v6.8h-6.7z M200.65 290.1h6.7v6.8h-6.7z M200.65 303.6h6.7v6.8h-6.7z M214.15 20.1h6.7v6.8h-6.7z M214.15 33.6h6.7v6.8h-6.7z M214.15 290.1h6.7v6.8h-6.7z M214.15 303.6h6.7v6.8h-6.7z M227.65 20.1h6.7v6.8h-6.7z M227.65 33.6h6.7v6.8h-6.7z M227.65 290.1h6.7v6.8h-6.7z M227.65 303.6h6.7v6.8h-6.7z M241.15 20.1h6.7v6.8h-6.7z M241.15 33.6h6.7v6.8h-6.7z M241.15 290.1h6.7v6.8h-6.7z M241.15 303.6h6.7v6.8h-6.7z M254.65 20.1h6.7v6.8h-6.7z M254.65 33.6h6.7v6.8h-6.7z M254.65 290.1h6.7v6.8h-6.7z M254.65 303.6h6.7v6.8h-6.7z M281.65 20.1h6.7v6.8h-6.7z M281.65 33.6h6.7v6.8h-6.7z M281.65 290.1h6.7v6.8h-6.7z M281.65 303.6h6.7v6.8h-6.7z M295.15 20.1h6.7v6.8h-6.7z M295.15 33.6h6.7v6.8h-6.7z M295.15 290.1h6.7v6.8h-6.7z M295.15 303.6h6.7v6.8h-6.7z M308.65 20.1h6.7v6.8h-6.7z M308.65 33.6h6.7v6.8h-6.7z M308.65 290.1h6.7v6.8h-6.7z M308.65 303.6h6.7v6.8h-6.7z M322.15 20.1h6.7v6.8h-6.7z M322.15 33.6h6.7v6.8h-6.7z M322.15 290.1h6.7v6.8h-6.7z M322.15 303.6h6.7v6.8h-6.7z M335.65 20.1h6.7v6.8h-6.7z M335.65 33.6h6.7v6.8h-6.7z M335.65 290.1h6.7v6.8h-6.7z M335.65 303.6h6.7v6.8h-6.7z M362.65 20.1h6.7v6.8h-6.7z M362.65 33.6h6.7v6.8h-6.7z M362.65 290.1h6.7v6.8h-6.7z M362.65 303.6h6.7v6.8h-6.7z M376.15 20.1h6.7v6.8h-6.7z M376.15 33.6h6.7v6.8h-6.7z M376.15 290.1h6.7v6.8h-6.7z M376.15 303.6h6.7v6.8h-6.7z M389.65 20.1h6.7v6.8h-6.7z M389.65 33.6h6.7v6.8h-6.7z M389.65 290.1h6.7v6.8h-6.7z M389.65 303.6h6.7v6.8h-6.7z M403.15 20.1h6.7v6.8h-6.7z M403.15 33.6h6.7v6.8h-6.7z M403.15 290.1h6.7v6.8h-6.7z M403.15 303.6h6.7v6.8h-6.7z M416.65 20.1h6.7v6.8h-6.7z M416.65 33.6h6.7v6.8h-6.7z M416.65 290.1h6.7v6.8h-6.7z M416.65 303.6h6.7v6.8h-6.7z M443.65 20.1h6.7v6.8h-6.7z M443.65 33.6h6.7v6.8h-6.7z M443.65 290.1h6.7v6.8h-6.7z M443.65 303.6h6.7v6.8h-6.7z M457.15 20.1h6.7v6.8h-6.7z M457.15 33.6h6.7v6.8h-6.7z M457.15 290.1h6.7v6.8h-6.7z M457.15 303.6h6.7v6.8h-6.7z M470.65 20.1h6.7v6.8h-6.7z M470.65 33.6h6.7v6.8h-6.7z M470.65 290.1h6.7v6.8h-6.7z M470.65 303.6h6.7v6.8h-6.7z M484.15 20.1h6.7v6.8h-6.7z M484.15 33.6h6.7v6.8h-6.7z M484.15 290.1h6.7v6.8h-6.7z M484.15 303.6h6.7v6.8h-6.7z M497.65 20.1h6.7v6.8h-6.7z M497.65 33.6h6.7v6.8h-6.7z M497.65 290.1h6.7v6.8h-6.7z M497.65 303.6h6.7v6.8h-6.7z M524.65 20.1h6.7v6.8h-6.7z M524.65 33.6h6.7v6.8h-6.7z M524.65 290.1h6.7v6.8h-6.7z M524.65 303.6h6.7v6.8h-6.7z M538.15 20.1h6.7v6.8h-6.7z M538.15 33.6h6.7v6.8h-6.7z M538.15 290.1h6.7v6.8h-6.7z M538.15 303.6h6.7v6.8h-6.7z M551.65 20.1h6.7v6.8h-6.7z M551.65 33.6h6.7v6.8h-6.7z M551.65 290.1h6.7v6.8h-6.7z M551.65 303.6h6.7v6.8h-6.7z M565.15 20.1h6.7v6.8h-6.7z M565.15 33.6h6.7v6.8h-6.7z M565.15 290.1h6.7v6.8h-6.7z M565.15 303.6h6.7v6.8h-6.7z M578.65 20.1h6.7v6.8h-6.7z M578.65 33.6h6.7v6.8h-6.7z M578.65 290.1h6.7v6.8h-6.7z M578.65 303.6h6.7v6.8h-6.7z M605.65 20.1h6.7v6.8h-6.7z M605.65 33.6h6.7v6.8h-6.7z M605.65 290.1h6.7v6.8h-6.7z M605.65 303.6h6.7v6.8h-6.7z M619.15 20.1h6.7v6.8h-6.7z M619.15 33.6h6.7v6.8h-6.7z M619.15 290.1h6.7v6.8h-6.7z M619.15 303.6h6.7v6.8h-6.7z M632.65 20.1h6.7v6.8h-6.7z M632.65 33.6h6.7v6.8h-6.7z M632.65 290.1h6.7v6.8h-6.7z M632.65 303.6h6.7v6.8h-6.7z M646.15 20.1h6.7v6.8h-6.7z M646.15 33.6h6.7v6.8h-6.7z M646.15 290.1h6.7v6.8h-6.7z M646.15 303.6h6.7v6.8h-6.7z M659.65 20.1h6.7v6.8h-6.7z M659.65 33.6h6.7v6.8h-6.7z M659.65 290.1h6.7v6.8h-6.7z M659.65 303.6h6.7v6.8h-6.7z M686.65 20.1h6.7v6.8h-6.7z M686.65 33.6h6.7v6.8h-6.7z M686.65 290.1h6.7v6.8h-6.7z M686.65 303.6h6.7v6.8h-6.7z M700.15 20.1h6.7v6.8h-6.7z M700.15 33.6h6.7v6.8h-6.7z M700.15 290.1h6.7v6.8h-6.7z M700.15 303.6h6.7v6.8h-6.7z M713.65 20.1h6.7v6.8h-6.7z M713.65 33.6h6.7v6.8h-6.7z M713.65 290.1h6.7v6.8h-6.7z M713.65 303.6h6.7v6.8h-6.7z M727.15 20.1h6.7v6.8h-6.7z M727.15 33.6h6.7v6.8h-6.7z M727.15 290.1h6.7v6.8h-6.7z M727.15 303.6h6.7v6.8h-6.7z M740.65 20.1h6.7v6.8h-6.7z M740.65 33.6h6.7v6.8h-6.7z M740.65 290.1h6.7v6.8h-6.7z M740.65 303.6h6.7v6.8h-6.7z M767.65 20.1h6.7v6.8h-6.7z M767.65 33.6h6.7v6.8h-6.7z M767.65 290.1h6.7v6.8h-6.7z M767.65 303.6h6.7v6.8h-6.7z M781.15 20.1h6.7v6.8h-6.7z M781.15 33.6h6.7v6.8h-6.7z M781.15 290.1h6.7v6.8h-6.7z M781.15 303.6h6.7v6.8h-6.7z M794.65 20.1h6.7v6.8h-6.7z M794.65 33.6h6.7v6.8h-6.7z M794.65 290.1h6.7v6.8h-6.7z M794.65 303.6h6.7v6.8h-6.7z M808.15 20.1h6.7v6.8h-6.7z M808.15 33.6h6.7v6.8h-6.7z M808.15 290.1h6.7v6.8h-6.7z M808.15 303.6h6.7v6.8h-6.7z M821.65 20.1h6.7v6.8h-6.7z M821.65 33.6h6.7v6.8h-6.7z M821.65 290.1h6.7v6.8h-6.7z M821.65 303.6h6.7v6.8h-6.7z" fill="#667B86"/>
+<path d="M18.15 89.8v-5.6h6.5 M18.15 193.3v-5.6h6.5 M18.15 103.3v-5.6h6.5 M18.15 206.8v-5.6h6.5 M18.15 116.8v-5.6h6.5 M18.15 220.3v-5.6h6.5 M18.15 130.3v-5.6h6.5 M18.15 233.8v-5.6h6.5 M18.15 143.8v-5.6h6.5 M18.15 247.3v-5.6h6.5 M31.65 89.8v-5.6h6.5 M31.65 193.3v-5.6h6.5 M31.65 103.3v-5.6h6.5 M31.65 206.8v-5.6h6.5 M31.65 116.8v-5.6h6.5 M31.65 220.3v-5.6h6.5 M31.65 130.3v-5.6h6.5 M31.65 233.8v-5.6h6.5 M31.65 143.8v-5.6h6.5 M31.65 247.3v-5.6h6.5 M45.15 89.8v-5.6h6.5 M45.15 193.3v-5.6h6.5 M45.15 103.3v-5.6h6.5 M45.15 206.8v-5.6h6.5 M45.15 116.8v-5.6h6.5 M45.15 220.3v-5.6h6.5 M45.15 130.3v-5.6h6.5 M45.15 233.8v-5.6h6.5 M45.15 143.8v-5.6h6.5 M45.15 247.3v-5.6h6.5 M58.65 89.8v-5.6h6.5 M58.65 193.3v-5.6h6.5 M58.65 103.3v-5.6h6.5 M58.65 206.8v-5.6h6.5 M58.65 116.8v-5.6h6.5 M58.65 220.3v-5.6h6.5 M58.65 130.3v-5.6h6.5 M58.65 233.8v-5.6h6.5 M58.65 143.8v-5.6h6.5 M58.65 247.3v-5.6h6.5 M72.15 89.8v-5.6h6.5 M72.15 193.3v-5.6h6.5 M72.15 103.3v-5.6h6.5 M72.15 206.8v-5.6h6.5 M72.15 116.8v-5.6h6.5 M72.15 220.3v-5.6h6.5 M72.15 130.3v-5.6h6.5 M72.15 233.8v-5.6h6.5 M72.15 143.8v-5.6h6.5 M72.15 247.3v-5.6h6.5 M85.65 89.8v-5.6h6.5 M85.65 193.3v-5.6h6.5 M85.65 103.3v-5.6h6.5 M85.65 206.8v-5.6h6.5 M85.65 116.8v-5.6h6.5 M85.65 220.3v-5.6h6.5 M85.65 130.3v-5.6h6.5 M85.65 233.8v-5.6h6.5 M85.65 143.8v-5.6h6.5 M85.65 247.3v-5.6h6.5 M99.15 89.8v-5.6h6.5 M99.15 193.3v-5.6h6.5 M99.15 103.3v-5.6h6.5 M99.15 206.8v-5.6h6.5 M99.15 116.8v-5.6h6.5 M99.15 220.3v-5.6h6.5 M99.15 130.3v-5.6h6.5 M99.15 233.8v-5.6h6.5 M99.15 143.8v-5.6h6.5 M99.15 247.3v-5.6h6.5 M112.65 89.8v-5.6h6.5 M112.65 193.3v-5.6h6.5 M112.65 103.3v-5.6h6.5 M112.65 206.8v-5.6h6.5 M112.65 116.8v-5.6h6.5 M112.65 220.3v-5.6h6.5 M112.65 130.3v-5.6h6.5 M112.65 233.8v-5.6h6.5 M112.65 143.8v-5.6h6.5 M112.65 247.3v-5.6h6.5 M126.15 89.8v-5.6h6.5 M126.15 193.3v-5.6h6.5 M126.15 103.3v-5.6h6.5 M126.15 206.8v-5.6h6.5 M126.15 116.8v-5.6h6.5 M126.15 220.3v-5.6h6.5 M126.15 130.3v-5.6h6.5 M126.15 233.8v-5.6h6.5 M126.15 143.8v-5.6h6.5 M126.15 247.3v-5.6h6.5 M139.65 89.8v-5.6h6.5 M139.65 193.3v-5.6h6.5 M139.65 103.3v-5.6h6.5 M139.65 206.8v-5.6h6.5 M139.65 116.8v-5.6h6.5 M139.65 220.3v-5.6h6.5 M139.65 130.3v-5.6h6.5 M139.65 233.8v-5.6h6.5 M139.65 143.8v-5.6h6.5 M139.65 247.3v-5.6h6.5 M153.15 89.8v-5.6h6.5 M153.15 193.3v-5.6h6.5 M153.15 103.3v-5.6h6.5 M153.15 206.8v-5.6h6.5 M153.15 116.8v-5.6h6.5 M153.15 220.3v-5.6h6.5 M153.15 130.3v-5.6h6.5 M153.15 233.8v-5.6h6.5 M153.15 143.8v-5.6h6.5 M153.15 247.3v-5.6h6.5 M166.65 89.8v-5.6h6.5 M166.65 193.3v-5.6h6.5 M166.65 103.3v-5.6h6.5 M166.65 206.8v-5.6h6.5 M166.65 116.8v-5.6h6.5 M166.65 220.3v-5.6h6.5 M166.65 130.3v-5.6h6.5 M166.65 233.8v-5.6h6.5 M166.65 143.8v-5.6h6.5 M166.65 247.3v-5.6h6.5 M180.15 89.8v-5.6h6.5 M180.15 193.3v-5.6h6.5 M180.15 103.3v-5.6h6.5 M180.15 206.8v-5.6h6.5 M180.15 116.8v-5.6h6.5 M180.15 220.3v-5.6h6.5 M180.15 130.3v-5.6h6.5 M180.15 233.8v-5.6h6.5 M180.15 143.8v-5.6h6.5 M180.15 247.3v-5.6h6.5 M193.65 89.8v-5.6h6.5 M193.65 193.3v-5.6h6.5 M193.65 103.3v-5.6h6.5 M193.65 206.8v-5.6h6.5 M193.65 116.8v-5.6h6.5 M193.65 220.3v-5.6h6.5 M193.65 130.3v-5.6h6.5 M193.65 233.8v-5.6h6.5 M193.65 143.8v-5.6h6.5 M193.65 247.3v-5.6h6.5 M207.15 89.8v-5.6h6.5 M207.15 193.3v-5.6h6.5 M207.15 103.3v-5.6h6.5 M207.15 206.8v-5.6h6.5 M207.15 116.8v-5.6h6.5 M207.15 220.3v-5.6h6.5 M207.15 130.3v-5.6h6.5 M207.15 233.8v-5.6h6.5 M207.15 143.8v-5.6h6.5 M207.15 247.3v-5.6h6.5 M220.65 89.8v-5.6h6.5 M220.65 193.3v-5.6h6.5 M220.65 103.3v-5.6h6.5 M220.65 206.8v-5.6h6.5 M220.65 116.8v-5.6h6.5 M220.65 220.3v-5.6h6.5 M220.65 130.3v-5.6h6.5 M220.65 233.8v-5.6h6.5 M220.65 143.8v-5.6h6.5 M220.65 247.3v-5.6h6.5 M234.15 89.8v-5.6h6.5 M234.15 193.3v-5.6h6.5 M234.15 103.3v-5.6h6.5 M234.15 206.8v-5.6h6.5 M234.15 116.8v-5.6h6.5 M234.15 220.3v-5.6h6.5 M234.15 130.3v-5.6h6.5 M234.15 233.8v-5.6h6.5 M234.15 143.8v-5.6h6.5 M234.15 247.3v-5.6h6.5 M247.65 89.8v-5.6h6.5 M247.65 193.3v-5.6h6.5 M247.65 103.3v-5.6h6.5 M247.65 206.8v-5.6h6.5 M247.65 116.8v-5.6h6.5 M247.65 220.3v-5.6h6.5 M247.65 130.3v-5.6h6.5 M247.65 233.8v-5.6h6.5 M247.65 143.8v-5.6h6.5 M247.65 247.3v-5.6h6.5 M261.15 89.8v-5.6h6.5 M261.15 193.3v-5.6h6.5 M261.15 103.3v-5.6h6.5 M261.15 206.8v-5.6h6.5 M261.15 116.8v-5.6h6.5 M261.15 220.3v-5.6h6.5 M261.15 130.3v-5.6h6.5 M261.15 233.8v-5.6h6.5 M261.15 143.8v-5.6h6.5 M261.15 247.3v-5.6h6.5 M274.65 89.8v-5.6h6.5 M274.65 193.3v-5.6h6.5 M274.65 103.3v-5.6h6.5 M274.65 206.8v-5.6h6.5 M274.65 116.8v-5.6h6.5 M274.65 220.3v-5.6h6.5 M274.65 130.3v-5.6h6.5 M274.65 233.8v-5.6h6.5 M274.65 143.8v-5.6h6.5 M274.65 247.3v-5.6h6.5 M288.15 89.8v-5.6h6.5 M288.15 193.3v-5.6h6.5 M288.15 103.3v-5.6h6.5 M288.15 206.8v-5.6h6.5 M288.15 116.8v-5.6h6.5 M288.15 220.3v-5.6h6.5 M288.15 130.3v-5.6h6.5 M288.15 233.8v-5.6h6.5 M288.15 143.8v-5.6h6.5 M288.15 247.3v-5.6h6.5 M301.65 89.8v-5.6h6.5 M301.65 193.3v-5.6h6.5 M301.65 103.3v-5.6h6.5 M301.65 206.8v-5.6h6.5 M301.65 116.8v-5.6h6.5 M301.65 220.3v-5.6h6.5 M301.65 130.3v-5.6h6.5 M301.65 233.8v-5.6h6.5 M301.65 143.8v-5.6h6.5 M301.65 247.3v-5.6h6.5 M315.15 89.8v-5.6h6.5 M315.15 193.3v-5.6h6.5 M315.15 103.3v-5.6h6.5 M315.15 206.8v-5.6h6.5 M315.15 116.8v-5.6h6.5 M315.15 220.3v-5.6h6.5 M315.15 130.3v-5.6h6.5 M315.15 233.8v-5.6h6.5 M315.15 143.8v-5.6h6.5 M315.15 247.3v-5.6h6.5 M328.65 89.8v-5.6h6.5 M328.65 193.3v-5.6h6.5 M328.65 103.3v-5.6h6.5 M328.65 206.8v-5.6h6.5 M328.65 116.8v-5.6h6.5 M328.65 220.3v-5.6h6.5 M328.65 130.3v-5.6h6.5 M328.65 233.8v-5.6h6.5 M328.65 143.8v-5.6h6.5 M328.65 247.3v-5.6h6.5 M342.15 89.8v-5.6h6.5 M342.15 193.3v-5.6h6.5 M342.15 103.3v-5.6h6.5 M342.15 206.8v-5.6h6.5 M342.15 116.8v-5.6h6.5 M342.15 220.3v-5.6h6.5 M342.15 130.3v-5.6h6.5 M342.15 233.8v-5.6h6.5 M342.15 143.8v-5.6h6.5 M342.15 247.3v-5.6h6.5 M355.65 89.8v-5.6h6.5 M355.65 193.3v-5.6h6.5 M355.65 103.3v-5.6h6.5 M355.65 206.8v-5.6h6.5 M355.65 116.8v-5.6h6.5 M355.65 220.3v-5.6h6.5 M355.65 130.3v-5.6h6.5 M355.65 233.8v-5.6h6.5 M355.65 143.8v-5.6h6.5 M355.65 247.3v-5.6h6.5 M369.15 89.8v-5.6h6.5 M369.15 193.3v-5.6h6.5 M369.15 103.3v-5.6h6.5 M369.15 206.8v-5.6h6.5 M369.15 116.8v-5.6h6.5 M369.15 220.3v-5.6h6.5 M369.15 130.3v-5.6h6.5 M369.15 233.8v-5.6h6.5 M369.15 143.8v-5.6h6.5 M369.15 247.3v-5.6h6.5 M382.65 89.8v-5.6h6.5 M382.65 193.3v-5.6h6.5 M382.65 103.3v-5.6h6.5 M382.65 206.8v-5.6h6.5 M382.65 116.8v-5.6h6.5 M382.65 220.3v-5.6h6.5 M382.65 130.3v-5.6h6.5 M382.65 233.8v-5.6h6.5 M382.65 143.8v-5.6h6.5 M382.65 247.3v-5.6h6.5 M396.15 89.8v-5.6h6.5 M396.15 193.3v-5.6h6.5 M396.15 103.3v-5.6h6.5 M396.15 206.8v-5.6h6.5 M396.15 116.8v-5.6h6.5 M396.15 220.3v-5.6h6.5 M396.15 130.3v-5.6h6.5 M396.15 233.8v-5.6h6.5 M396.15 143.8v-5.6h6.5 M396.15 247.3v-5.6h6.5 M409.65 89.8v-5.6h6.5 M409.65 193.3v-5.6h6.5 M409.65 103.3v-5.6h6.5 M409.65 206.8v-5.6h6.5 M409.65 116.8v-5.6h6.5 M409.65 220.3v-5.6h6.5 M409.65 130.3v-5.6h6.5 M409.65 233.8v-5.6h6.5 M409.65 143.8v-5.6h6.5 M409.65 247.3v-5.6h6.5 M423.15 89.8v-5.6h6.5 M423.15 193.3v-5.6h6.5 M423.15 103.3v-5.6h6.5 M423.15 206.8v-5.6h6.5 M423.15 116.8v-5.6h6.5 M423.15 220.3v-5.6h6.5 M423.15 130.3v-5.6h6.5 M423.15 233.8v-5.6h6.5 M423.15 143.8v-5.6h6.5 M423.15 247.3v-5.6h6.5 M436.65 89.8v-5.6h6.5 M436.65 193.3v-5.6h6.5 M436.65 103.3v-5.6h6.5 M436.65 206.8v-5.6h6.5 M436.65 116.8v-5.6h6.5 M436.65 220.3v-5.6h6.5 M436.65 130.3v-5.6h6.5 M436.65 233.8v-5.6h6.5 M436.65 143.8v-5.6h6.5 M436.65 247.3v-5.6h6.5 M450.15 89.8v-5.6h6.5 M450.15 193.3v-5.6h6.5 M450.15 103.3v-5.6h6.5 M450.15 206.8v-5.6h6.5 M450.15 116.8v-5.6h6.5 M450.15 220.3v-5.6h6.5 M450.15 130.3v-5.6h6.5 M450.15 233.8v-5.6h6.5 M450.15 143.8v-5.6h6.5 M450.15 247.3v-5.6h6.5 M463.65 89.8v-5.6h6.5 M463.65 193.3v-5.6h6.5 M463.65 103.3v-5.6h6.5 M463.65 206.8v-5.6h6.5 M463.65 116.8v-5.6h6.5 M463.65 220.3v-5.6h6.5 M463.65 130.3v-5.6h6.5 M463.65 233.8v-5.6h6.5 M463.65 143.8v-5.6h6.5 M463.65 247.3v-5.6h6.5 M477.15 89.8v-5.6h6.5 M477.15 193.3v-5.6h6.5 M477.15 103.3v-5.6h6.5 M477.15 206.8v-5.6h6.5 M477.15 116.8v-5.6h6.5 M477.15 220.3v-5.6h6.5 M477.15 130.3v-5.6h6.5 M477.15 233.8v-5.6h6.5 M477.15 143.8v-5.6h6.5 M477.15 247.3v-5.6h6.5 M490.65 89.8v-5.6h6.5 M490.65 193.3v-5.6h6.5 M490.65 103.3v-5.6h6.5 M490.65 206.8v-5.6h6.5 M490.65 116.8v-5.6h6.5 M490.65 220.3v-5.6h6.5 M490.65 130.3v-5.6h6.5 M490.65 233.8v-5.6h6.5 M490.65 143.8v-5.6h6.5 M490.65 247.3v-5.6h6.5 M504.15 89.8v-5.6h6.5 M504.15 193.3v-5.6h6.5 M504.15 103.3v-5.6h6.5 M504.15 206.8v-5.6h6.5 M504.15 116.8v-5.6h6.5 M504.15 220.3v-5.6h6.5 M504.15 130.3v-5.6h6.5 M504.15 233.8v-5.6h6.5 M504.15 143.8v-5.6h6.5 M504.15 247.3v-5.6h6.5 M517.65 89.8v-5.6h6.5 M517.65 193.3v-5.6h6.5 M517.65 103.3v-5.6h6.5 M517.65 206.8v-5.6h6.5 M517.65 116.8v-5.6h6.5 M517.65 220.3v-5.6h6.5 M517.65 130.3v-5.6h6.5 M517.65 233.8v-5.6h6.5 M517.65 143.8v-5.6h6.5 M517.65 247.3v-5.6h6.5 M531.15 89.8v-5.6h6.5 M531.15 193.3v-5.6h6.5 M531.15 103.3v-5.6h6.5 M531.15 206.8v-5.6h6.5 M531.15 116.8v-5.6h6.5 M531.15 220.3v-5.6h6.5 M531.15 130.3v-5.6h6.5 M531.15 233.8v-5.6h6.5 M531.15 143.8v-5.6h6.5 M531.15 247.3v-5.6h6.5 M544.65 89.8v-5.6h6.5 M544.65 193.3v-5.6h6.5 M544.65 103.3v-5.6h6.5 M544.65 206.8v-5.6h6.5 M544.65 116.8v-5.6h6.5 M544.65 220.3v-5.6h6.5 M544.65 130.3v-5.6h6.5 M544.65 233.8v-5.6h6.5 M544.65 143.8v-5.6h6.5 M544.65 247.3v-5.6h6.5 M558.15 89.8v-5.6h6.5 M558.15 193.3v-5.6h6.5 M558.15 103.3v-5.6h6.5 M558.15 206.8v-5.6h6.5 M558.15 116.8v-5.6h6.5 M558.15 220.3v-5.6h6.5 M558.15 130.3v-5.6h6.5 M558.15 233.8v-5.6h6.5 M558.15 143.8v-5.6h6.5 M558.15 247.3v-5.6h6.5 M571.65 89.8v-5.6h6.5 M571.65 193.3v-5.6h6.5 M571.65 103.3v-5.6h6.5 M571.65 206.8v-5.6h6.5 M571.65 116.8v-5.6h6.5 M571.65 220.3v-5.6h6.5 M571.65 130.3v-5.6h6.5 M571.65 233.8v-5.6h6.5 M571.65 143.8v-5.6h6.5 M571.65 247.3v-5.6h6.5 M585.15 89.8v-5.6h6.5 M585.15 193.3v-5.6h6.5 M585.15 103.3v-5.6h6.5 M585.15 206.8v-5.6h6.5 M585.15 116.8v-5.6h6.5 M585.15 220.3v-5.6h6.5 M585.15 130.3v-5.6h6.5 M585.15 233.8v-5.6h6.5 M585.15 143.8v-5.6h6.5 M585.15 247.3v-5.6h6.5 M598.65 89.8v-5.6h6.5 M598.65 193.3v-5.6h6.5 M598.65 103.3v-5.6h6.5 M598.65 206.8v-5.6h6.5 M598.65 116.8v-5.6h6.5 M598.65 220.3v-5.6h6.5 M598.65 130.3v-5.6h6.5 M598.65 233.8v-5.6h6.5 M598.65 143.8v-5.6h6.5 M598.65 247.3v-5.6h6.5 M612.15 89.8v-5.6h6.5 M612.15 193.3v-5.6h6.5 M612.15 103.3v-5.6h6.5 M612.15 206.8v-5.6h6.5 M612.15 116.8v-5.6h6.5 M612.15 220.3v-5.6h6.5 M612.15 130.3v-5.6h6.5 M612.15 233.8v-5.6h6.5 M612.15 143.8v-5.6h6.5 M612.15 247.3v-5.6h6.5 M625.65 89.8v-5.6h6.5 M625.65 193.3v-5.6h6.5 M625.65 103.3v-5.6h6.5 M625.65 206.8v-5.6h6.5 M625.65 116.8v-5.6h6.5 M625.65 220.3v-5.6h6.5 M625.65 130.3v-5.6h6.5 M625.65 233.8v-5.6h6.5 M625.65 143.8v-5.6h6.5 M625.65 247.3v-5.6h6.5 M639.15 89.8v-5.6h6.5 M639.15 193.3v-5.6h6.5 M639.15 103.3v-5.6h6.5 M639.15 206.8v-5.6h6.5 M639.15 116.8v-5.6h6.5 M639.15 220.3v-5.6h6.5 M639.15 130.3v-5.6h6.5 M639.15 233.8v-5.6h6.5 M639.15 143.8v-5.6h6.5 M639.15 247.3v-5.6h6.5 M652.65 89.8v-5.6h6.5 M652.65 193.3v-5.6h6.5 M652.65 103.3v-5.6h6.5 M652.65 206.8v-5.6h6.5 M652.65 116.8v-5.6h6.5 M652.65 220.3v-5.6h6.5 M652.65 130.3v-5.6h6.5 M652.65 233.8v-5.6h6.5 M652.65 143.8v-5.6h6.5 M652.65 247.3v-5.6h6.5 M666.15 89.8v-5.6h6.5 M666.15 193.3v-5.6h6.5 M666.15 103.3v-5.6h6.5 M666.15 206.8v-5.6h6.5 M666.15 116.8v-5.6h6.5 M666.15 220.3v-5.6h6.5 M666.15 130.3v-5.6h6.5 M666.15 233.8v-5.6h6.5 M666.15 143.8v-5.6h6.5 M666.15 247.3v-5.6h6.5 M679.65 89.8v-5.6h6.5 M679.65 193.3v-5.6h6.5 M679.65 103.3v-5.6h6.5 M679.65 206.8v-5.6h6.5 M679.65 116.8v-5.6h6.5 M679.65 220.3v-5.6h6.5 M679.65 130.3v-5.6h6.5 M679.65 233.8v-5.6h6.5 M679.65 143.8v-5.6h6.5 M679.65 247.3v-5.6h6.5 M693.15 89.8v-5.6h6.5 M693.15 193.3v-5.6h6.5 M693.15 103.3v-5.6h6.5 M693.15 206.8v-5.6h6.5 M693.15 116.8v-5.6h6.5 M693.15 220.3v-5.6h6.5 M693.15 130.3v-5.6h6.5 M693.15 233.8v-5.6h6.5 M693.15 143.8v-5.6h6.5 M693.15 247.3v-5.6h6.5 M706.65 89.8v-5.6h6.5 M706.65 193.3v-5.6h6.5 M706.65 103.3v-5.6h6.5 M706.65 206.8v-5.6h6.5 M706.65 116.8v-5.6h6.5 M706.65 220.3v-5.6h6.5 M706.65 130.3v-5.6h6.5 M706.65 233.8v-5.6h6.5 M706.65 143.8v-5.6h6.5 M706.65 247.3v-5.6h6.5 M720.15 89.8v-5.6h6.5 M720.15 193.3v-5.6h6.5 M720.15 103.3v-5.6h6.5 M720.15 206.8v-5.6h6.5 M720.15 116.8v-5.6h6.5 M720.15 220.3v-5.6h6.5 M720.15 130.3v-5.6h6.5 M720.15 233.8v-5.6h6.5 M720.15 143.8v-5.6h6.5 M720.15 247.3v-5.6h6.5 M733.65 89.8v-5.6h6.5 M733.65 193.3v-5.6h6.5 M733.65 103.3v-5.6h6.5 M733.65 206.8v-5.6h6.5 M733.65 116.8v-5.6h6.5 M733.65 220.3v-5.6h6.5 M733.65 130.3v-5.6h6.5 M733.65 233.8v-5.6h6.5 M733.65 143.8v-5.6h6.5 M733.65 247.3v-5.6h6.5 M747.15 89.8v-5.6h6.5 M747.15 193.3v-5.6h6.5 M747.15 103.3v-5.6h6.5 M747.15 206.8v-5.6h6.5 M747.15 116.8v-5.6h6.5 M747.15 220.3v-5.6h6.5 M747.15 130.3v-5.6h6.5 M747.15 233.8v-5.6h6.5 M747.15 143.8v-5.6h6.5 M747.15 247.3v-5.6h6.5 M760.65 89.8v-5.6h6.5 M760.65 193.3v-5.6h6.5 M760.65 103.3v-5.6h6.5 M760.65 206.8v-5.6h6.5 M760.65 116.8v-5.6h6.5 M760.65 220.3v-5.6h6.5 M760.65 130.3v-5.6h6.5 M760.65 233.8v-5.6h6.5 M760.65 143.8v-5.6h6.5 M760.65 247.3v-5.6h6.5 M774.15 89.8v-5.6h6.5 M774.15 193.3v-5.6h6.5 M774.15 103.3v-5.6h6.5 M774.15 206.8v-5.6h6.5 M774.15 116.8v-5.6h6.5 M774.15 220.3v-5.6h6.5 M774.15 130.3v-5.6h6.5 M774.15 233.8v-5.6h6.5 M774.15 143.8v-5.6h6.5 M774.15 247.3v-5.6h6.5 M787.65 89.8v-5.6h6.5 M787.65 193.3v-5.6h6.5 M787.65 103.3v-5.6h6.5 M787.65 206.8v-5.6h6.5 M787.65 116.8v-5.6h6.5 M787.65 220.3v-5.6h6.5 M787.65 130.3v-5.6h6.5 M787.65 233.8v-5.6h6.5 M787.65 143.8v-5.6h6.5 M787.65 247.3v-5.6h6.5 M801.15 89.8v-5.6h6.5 M801.15 193.3v-5.6h6.5 M801.15 103.3v-5.6h6.5 M801.15 206.8v-5.6h6.5 M801.15 116.8v-5.6h6.5 M801.15 220.3v-5.6h6.5 M801.15 130.3v-5.6h6.5 M801.15 233.8v-5.6h6.5 M801.15 143.8v-5.6h6.5 M801.15 247.3v-5.6h6.5 M814.65 89.8v-5.6h6.5 M814.65 193.3v-5.6h6.5 M814.65 103.3v-5.6h6.5 M814.65 206.8v-5.6h6.5 M814.65 116.8v-5.6h6.5 M814.65 220.3v-5.6h6.5 M814.65 130.3v-5.6h6.5 M814.65 233.8v-5.6h6.5 M814.65 143.8v-5.6h6.5 M814.65 247.3v-5.6h6.5 M828.15 89.8v-5.6h6.5 M828.15 193.3v-5.6h6.5 M828.15 103.3v-5.6h6.5 M828.15 206.8v-5.6h6.5 M828.15 116.8v-5.6h6.5 M828.15 220.3v-5.6h6.5 M828.15 130.3v-5.6h6.5 M828.15 233.8v-5.6h6.5 M828.15 143.8v-5.6h6.5 M828.15 247.3v-5.6h6.5 M841.65 89.8v-5.6h6.5 M841.65 193.3v-5.6h6.5 M841.65 103.3v-5.6h6.5 M841.65 206.8v-5.6h6.5 M841.65 116.8v-5.6h6.5 M841.65 220.3v-5.6h6.5 M841.65 130.3v-5.6h6.5 M841.65 233.8v-5.6h6.5 M841.65 143.8v-5.6h6.5 M841.65 247.3v-5.6h6.5 M855.15 89.8v-5.6h6.5 M855.15 193.3v-5.6h6.5 M855.15 103.3v-5.6h6.5 M855.15 206.8v-5.6h6.5 M855.15 116.8v-5.6h6.5 M855.15 220.3v-5.6h6.5 M855.15 130.3v-5.6h6.5 M855.15 233.8v-5.6h6.5 M855.15 143.8v-5.6h6.5 M855.15 247.3v-5.6h6.5 M38.65 25.8v-5.6h6.5 M38.65 39.3v-5.6h6.5 M38.65 295.8v-5.6h6.5 M38.65 309.3v-5.6h6.5 M52.15 25.8v-5.6h6.5 M52.15 39.3v-5.6h6.5 M52.15 295.8v-5.6h6.5 M52.15 309.3v-5.6h6.5 M65.65 25.8v-5.6h6.5 M65.65 39.3v-5.6h6.5 M65.65 295.8v-5.6h6.5 M65.65 309.3v-5.6h6.5 M79.15 25.8v-5.6h6.5 M79.15 39.3v-5.6h6.5 M79.15 295.8v-5.6h6.5 M79.15 309.3v-5.6h6.5 M92.65 25.8v-5.6h6.5 M92.65 39.3v-5.6h6.5 M92.65 295.8v-5.6h6.5 M92.65 309.3v-5.6h6.5 M119.65 25.8v-5.6h6.5 M119.65 39.3v-5.6h6.5 M119.65 295.8v-5.6h6.5 M119.65 309.3v-5.6h6.5 M133.15 25.8v-5.6h6.5 M133.15 39.3v-5.6h6.5 M133.15 295.8v-5.6h6.5 M133.15 309.3v-5.6h6.5 M146.65 25.8v-5.6h6.5 M146.65 39.3v-5.6h6.5 M146.65 295.8v-5.6h6.5 M146.65 309.3v-5.6h6.5 M160.15 25.8v-5.6h6.5 M160.15 39.3v-5.6h6.5 M160.15 295.8v-5.6h6.5 M160.15 309.3v-5.6h6.5 M173.65 25.8v-5.6h6.5 M173.65 39.3v-5.6h6.5 M173.65 295.8v-5.6h6.5 M173.65 309.3v-5.6h6.5 M200.65 25.8v-5.6h6.5 M200.65 39.3v-5.6h6.5 M200.65 295.8v-5.6h6.5 M200.65 309.3v-5.6h6.5 M214.15 25.8v-5.6h6.5 M214.15 39.3v-5.6h6.5 M214.15 295.8v-5.6h6.5 M214.15 309.3v-5.6h6.5 M227.65 25.8v-5.6h6.5 M227.65 39.3v-5.6h6.5 M227.65 295.8v-5.6h6.5 M227.65 309.3v-5.6h6.5 M241.15 25.8v-5.6h6.5 M241.15 39.3v-5.6h6.5 M241.15 295.8v-5.6h6.5 M241.15 309.3v-5.6h6.5 M254.65 25.8v-5.6h6.5 M254.65 39.3v-5.6h6.5 M254.65 295.8v-5.6h6.5 M254.65 309.3v-5.6h6.5 M281.65 25.8v-5.6h6.5 M281.65 39.3v-5.6h6.5 M281.65 295.8v-5.6h6.5 M281.65 309.3v-5.6h6.5 M295.15 25.8v-5.6h6.5 M295.15 39.3v-5.6h6.5 M295.15 295.8v-5.6h6.5 M295.15 309.3v-5.6h6.5 M308.65 25.8v-5.6h6.5 M308.65 39.3v-5.6h6.5 M308.65 295.8v-5.6h6.5 M308.65 309.3v-5.6h6.5 M322.15 25.8v-5.6h6.5 M322.15 39.3v-5.6h6.5 M322.15 295.8v-5.6h6.5 M322.15 309.3v-5.6h6.5 M335.65 25.8v-5.6h6.5 M335.65 39.3v-5.6h6.5 M335.65 295.8v-5.6h6.5 M335.65 309.3v-5.6h6.5 M362.65 25.8v-5.6h6.5 M362.65 39.3v-5.6h6.5 M362.65 295.8v-5.6h6.5 M362.65 309.3v-5.6h6.5 M376.15 25.8v-5.6h6.5 M376.15 39.3v-5.6h6.5 M376.15 295.8v-5.6h6.5 M376.15 309.3v-5.6h6.5 M389.65 25.8v-5.6h6.5 M389.65 39.3v-5.6h6.5 M389.65 295.8v-5.6h6.5 M389.65 309.3v-5.6h6.5 M403.15 25.8v-5.6h6.5 M403.15 39.3v-5.6h6.5 M403.15 295.8v-5.6h6.5 M403.15 309.3v-5.6h6.5 M416.65 25.8v-5.6h6.5 M416.65 39.3v-5.6h6.5 M416.65 295.8v-5.6h6.5 M416.65 309.3v-5.6h6.5 M443.65 25.8v-5.6h6.5 M443.65 39.3v-5.6h6.5 M443.65 295.8v-5.6h6.5 M443.65 309.3v-5.6h6.5 M457.15 25.8v-5.6h6.5 M457.15 39.3v-5.6h6.5 M457.15 295.8v-5.6h6.5 M457.15 309.3v-5.6h6.5 M470.65 25.8v-5.6h6.5 M470.65 39.3v-5.6h6.5 M470.65 295.8v-5.6h6.5 M470.65 309.3v-5.6h6.5 M484.15 25.8v-5.6h6.5 M484.15 39.3v-5.6h6.5 M484.15 295.8v-5.6h6.5 M484.15 309.3v-5.6h6.5 M497.65 25.8v-5.6h6.5 M497.65 39.3v-5.6h6.5 M497.65 295.8v-5.6h6.5 M497.65 309.3v-5.6h6.5 M524.65 25.8v-5.6h6.5 M524.65 39.3v-5.6h6.5 M524.65 295.8v-5.6h6.5 M524.65 309.3v-5.6h6.5 M538.15 25.8v-5.6h6.5 M538.15 39.3v-5.6h6.5 M538.15 295.8v-5.6h6.5 M538.15 309.3v-5.6h6.5 M551.65 25.8v-5.6h6.5 M551.65 39.3v-5.6h6.5 M551.65 295.8v-5.6h6.5 M551.65 309.3v-5.6h6.5 M565.15 25.8v-5.6h6.5 M565.15 39.3v-5.6h6.5 M565.15 295.8v-5.6h6.5 M565.15 309.3v-5.6h6.5 M578.65 25.8v-5.6h6.5 M578.65 39.3v-5.6h6.5 M578.65 295.8v-5.6h6.5 M578.65 309.3v-5.6h6.5 M605.65 25.8v-5.6h6.5 M605.65 39.3v-5.6h6.5 M605.65 295.8v-5.6h6.5 M605.65 309.3v-5.6h6.5 M619.15 25.8v-5.6h6.5 M619.15 39.3v-5.6h6.5 M619.15 295.8v-5.6h6.5 M619.15 309.3v-5.6h6.5 M632.65 25.8v-5.6h6.5 M632.65 39.3v-5.6h6.5 M632.65 295.8v-5.6h6.5 M632.65 309.3v-5.6h6.5 M646.15 25.8v-5.6h6.5 M646.15 39.3v-5.6h6.5 M646.15 295.8v-5.6h6.5 M646.15 309.3v-5.6h6.5 M659.65 25.8v-5.6h6.5 M659.65 39.3v-5.6h6.5 M659.65 295.8v-5.6h6.5 M659.65 309.3v-5.6h6.5 M686.65 25.8v-5.6h6.5 M686.65 39.3v-5.6h6.5 M686.65 295.8v-5.6h6.5 M686.65 309.3v-5.6h6.5 M700.15 25.8v-5.6h6.5 M700.15 39.3v-5.6h6.5 M700.15 295.8v-5.6h6.5 M700.15 309.3v-5.6h6.5 M713.65 25.8v-5.6h6.5 M713.65 39.3v-5.6h6.5 M713.65 295.8v-5.6h6.5 M713.65 309.3v-5.6h6.5 M727.15 25.8v-5.6h6.5 M727.15 39.3v-5.6h6.5 M727.15 295.8v-5.6h6.5 M727.15 309.3v-5.6h6.5 M740.65 25.8v-5.6h6.5 M740.65 39.3v-5.6h6.5 M740.65 295.8v-5.6h6.5 M740.65 309.3v-5.6h6.5 M767.65 25.8v-5.6h6.5 M767.65 39.3v-5.6h6.5 M767.65 295.8v-5.6h6.5 M767.65 309.3v-5.6h6.5 M781.15 25.8v-5.6h6.5 M781.15 39.3v-5.6h6.5 M781.15 295.8v-5.6h6.5 M781.15 309.3v-5.6h6.5 M794.65 25.8v-5.6h6.5 M794.65 39.3v-5.6h6.5 M794.65 295.8v-5.6h6.5 M794.65 309.3v-5.6h6.5 M808.15 25.8v-5.6h6.5 M808.15 39.3v-5.6h6.5 M808.15 295.8v-5.6h6.5 M808.15 309.3v-5.6h6.5 M821.65 25.8v-5.6h6.5 M821.65 39.3v-5.6h6.5 M821.65 295.8v-5.6h6.5 M821.65 309.3v-5.6h6.5" fill="none" stroke="#9EAFB8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="92" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">j</text>
+<text x="8" y="196" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">e</text>
+<text x="871" y="92" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">j</text>
+<text x="871" y="196" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">e</text>
+<text x="8" y="105.5" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">i</text>
+<text x="8" y="209.5" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">d</text>
+<text x="871" y="105.5" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">i</text>
+<text x="871" y="209.5" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">d</text>
+<text x="8" y="119" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">h</text>
+<text x="8" y="223" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">c</text>
+<text x="871" y="119" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">h</text>
+<text x="871" y="223" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">c</text>
+<text x="8" y="132.5" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">g</text>
+<text x="8" y="236.5" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">b</text>
+<text x="871" y="132.5" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">g</text>
+<text x="871" y="236.5" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">b</text>
+<text x="8" y="146" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">f</text>
+<text x="8" y="250" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">a</text>
+<text x="871" y="146" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">f</text>
+<text x="871" y="250" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">a</text>
+<rect x="110" y="335" width="27" height="12" rx="1" fill="#A4BAC2" stroke="#839AA6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="114" y="336" width="19" height="4" rx="0" fill="#D6E3E8"/>
+<rect x="283" y="335" width="27" height="12" rx="1" fill="#A4BAC2" stroke="#839AA6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="287" y="336" width="19" height="4" rx="0" fill="#D6E3E8"/>
+<rect x="462" y="335" width="27" height="12" rx="1" fill="#A4BAC2" stroke="#839AA6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="466" y="336" width="19" height="4" rx="0" fill="#D6E3E8"/>
+<rect x="645" y="335" width="27" height="12" rx="1" fill="#A4BAC2" stroke="#839AA6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="649" y="336" width="19" height="4" rx="0" fill="#D6E3E8"/>
+<rect x="801" y="335" width="27" height="12" rx="1" fill="#A4BAC2" stroke="#839AA6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="805" y="336" width="19" height="4" rx="0" fill="#D6E3E8"/>
+</g>
+<path d="M461.077 494 L461.077 674.947" fill="none" stroke="#7C9EAA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<ellipse cx="461.077" cy="674.947" rx="5" ry="3.9" fill="#FFFFFF" stroke="#006F70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M488.077 494 L488.077 676.027" fill="none" stroke="#7C9EAA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<ellipse cx="488.077" cy="676.027" rx="5" ry="3.9" fill="#FFFFFF" stroke="#006F70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M636.577 494 L636.577 681.967" fill="none" stroke="#7C9EAA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<ellipse cx="636.577" cy="681.967" rx="5" ry="3.9" fill="#FFFFFF" stroke="#006F70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M677.077 494 L677.077 683.587" fill="none" stroke="#7C9EAA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<ellipse cx="677.077" cy="683.587" rx="5" ry="3.9" fill="#FFFFFF" stroke="#006F70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M744.577 494 L744.577 686.287" fill="none" stroke="#7C9EAA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<ellipse cx="744.577" cy="686.287" rx="5" ry="3.9" fill="#FFFFFF" stroke="#006F70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M785.077 494 L785.077 687.907" fill="none" stroke="#7C9EAA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<ellipse cx="785.077" cy="687.907" rx="5" ry="3.9" fill="#FFFFFF" stroke="#006F70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M825.577 494 L825.577 689.527" fill="none" stroke="#7C9EAA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<ellipse cx="825.577" cy="689.527" rx="5" ry="3.9" fill="#FFFFFF" stroke="#006F70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M972.188 355 L972.188 652.915" fill="none" stroke="#7C9EAA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<ellipse cx="972.188" cy="652.915" rx="5" ry="3.9" fill="#FFFFFF" stroke="#006F70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1215.188 355 L1215.188 662.635" fill="none" stroke="#7C9EAA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<ellipse cx="1215.188" cy="662.635" rx="5" ry="3.9" fill="#FFFFFF" stroke="#006F70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M938.325 355 L938.325 775.45" fill="none" stroke="#7C9EAA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<ellipse cx="938.325" cy="775.45" rx="5" ry="3.9" fill="#FFFFFF" stroke="#006F70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1181.325 355 L1181.325 785.17" fill="none" stroke="#7C9EAA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<ellipse cx="1181.325" cy="785.17" rx="5" ry="3.9" fill="#FFFFFF" stroke="#006F70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="ultrasonic" transform="matrix(1 0.028 -0.085 1 444 167)">
+<rect x="3" y="5" width="283" height="125" rx="9" fill="#0A345D" stroke="#062E4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="283" height="124" rx="9" fill="url(#blueBoard)" stroke="#103B5A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="11" cy="11" rx="6.2" ry="6.2" fill="#E4CD8E" stroke="#D8E6EB" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="11" cy="11" rx="4.3" ry="4.3" fill="#466378"/>
+<ellipse cx="11" cy="112" rx="6.2" ry="6.2" fill="#E4CD8E" stroke="#D8E6EB" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="11" cy="112" rx="4.3" ry="4.3" fill="#466378"/>
+<ellipse cx="272" cy="11" rx="6.2" ry="6.2" fill="#E4CD8E" stroke="#D8E6EB" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="272" cy="11" rx="4.3" ry="4.3" fill="#466378"/>
+<ellipse cx="272" cy="112" rx="6.2" ry="6.2" fill="#E4CD8E" stroke="#D8E6EB" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="272" cy="112" rx="4.3" ry="4.3" fill="#466378"/>
+<rect x="134" y="19" width="19" height="9" rx="2" fill="#222B31" stroke="#A1B1C0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="133" y="19" width="4" height="9" rx="1" fill="url(#polished)"/>
+<rect x="149" y="19" width="4" height="9" rx="1" fill="url(#polished)"/>
+<rect x="134" y="79" width="19" height="9" rx="2" fill="#222B31" stroke="#A1B1C0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="133" y="79" width="4" height="9" rx="1" fill="url(#polished)"/>
+<rect x="149" y="79" width="4" height="9" rx="1" fill="url(#polished)"/>
+<rect x="116" y="35" width="55" height="23" rx="10" fill="url(#shield)" stroke="#495C6A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="144" y="50" fill="#324B58" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="10" font-weight="700" text-anchor="middle">40 kHz</text>
+<text x="142" y="73" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="10" font-weight="700" text-anchor="middle">HC-SR04</text>
+<g transform="matrix(0.964 0 0 0.96 -2 2)">
+<ellipse cx="74" cy="66" rx="55" ry="51" fill="#0B3B5F"/>
+<path d="M17 67 L9 45 h104 l8 22 a52 48 0 1 1 -104 0Z" fill="url(#polished)" stroke="#647F8F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="61" cy="45" rx="52" ry="48" fill="url(#polished)" stroke="#537282" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="61" cy="45" rx="45" ry="42" fill="#849BA9" stroke="#EFF8FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="61" cy="45" rx="39" ry="36" fill="#233746" stroke="#B9CED8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 61 45)">
+<path d="M-14.177 -29.696 L14.177 -29.696 M-32 -13.157 L-32 13.157 M-21 -25.984 L21 -25.984 M-28 -19.488 L-28 19.488 M-25.475 -22.272 L25.475 -22.272 M-24 -23.641 L-24 23.641 M-28.723 -18.56 L28.723 -18.56 M-20 -26.655 L-20 26.655 M-31.129 -14.848 L31.129 -14.848 M-16 -28.887 L-16 28.887 M-32.879 -11.136 L32.879 -11.136 M-12 -30.511 L-12 30.511 M-34.073 -7.424 L34.073 -7.424 M-8 -31.62 L-8 31.62 M-34.771 -3.712 L34.771 -3.712 M-4 -32.267 L-4 32.267 M-35 0 L35 0 M0 -32.48 L0 32.48 M-34.771 3.712 L34.771 3.712 M4 -32.267 L4 32.267 M-34.073 7.424 L34.073 7.424 M8 -31.62 L8 31.62 M-32.879 11.136 L32.879 11.136 M12 -30.511 L12 30.511 M-31.129 14.848 L31.129 14.848 M16 -28.887 L16 28.887 M-28.723 18.56 L28.723 18.56 M20 -26.655 L20 26.655 M-25.475 22.272 L25.475 22.272 M24 -23.641 L24 23.641 M-21 25.984 L21 25.984 M28 -19.488 L28 19.488 M-14.177 29.696 L14.177 29.696 M32 -13.157 L32 13.157" fill="none" stroke="#7C97A7" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="matrix(0.964 0 0 0.96 15 2)">
+<ellipse cx="231" cy="66" rx="55" ry="51" fill="#0B3B5F"/>
+<path d="M174 67 L166 45 h104 l8 22 a52 48 0 1 1 -104 0Z" fill="url(#polished)" stroke="#647F8F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="218" cy="45" rx="52" ry="48" fill="url(#polished)" stroke="#537282" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="218" cy="45" rx="45" ry="42" fill="#849BA9" stroke="#EFF8FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="218" cy="45" rx="39" ry="36" fill="#233746" stroke="#B9CED8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 218 45)">
+<path d="M-14.177 -29.696 L14.177 -29.696 M-32 -13.157 L-32 13.157 M-21 -25.984 L21 -25.984 M-28 -19.488 L-28 19.488 M-25.475 -22.272 L25.475 -22.272 M-24 -23.641 L-24 23.641 M-28.723 -18.56 L28.723 -18.56 M-20 -26.655 L-20 26.655 M-31.129 -14.848 L31.129 -14.848 M-16 -28.887 L-16 28.887 M-32.879 -11.136 L32.879 -11.136 M-12 -30.511 L-12 30.511 M-34.073 -7.424 L34.073 -7.424 M-8 -31.62 L-8 31.62 M-34.771 -3.712 L34.771 -3.712 M-4 -32.267 L-4 32.267 M-35 0 L35 0 M0 -32.48 L0 32.48 M-34.771 3.712 L34.771 3.712 M4 -32.267 L4 32.267 M-34.073 7.424 L34.073 7.424 M8 -31.62 L8 31.62 M-32.879 11.136 L32.879 11.136 M12 -30.511 L12 30.511 M-31.129 14.848 L31.129 14.848 M16 -28.887 L16 28.887 M-28.723 18.56 L28.723 18.56 M20 -26.655 L20 26.655 M-25.475 22.272 L25.475 22.272 M24 -23.641 L24 23.641 M-21 25.984 L21 25.984 M28 -19.488 L28 19.488 M-14.177 29.696 L14.177 29.696 M32 -13.157 L32 13.157" fill="none" stroke="#7C97A7" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="96" y="115" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="10.3" font-weight="700" text-anchor="middle">VCC</text>
+<rect x="92.8" y="124" width="6.4" height="42" rx="1" fill="url(#brass)"/>
+<rect x="87" y="124" width="18" height="14" rx="2" fill="#122331"/>
+<text x="127" y="115" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="10.3" font-weight="700" text-anchor="middle">Trig</text>
+<rect x="123.8" y="124" width="6.4" height="42" rx="1" fill="url(#brass)"/>
+<rect x="118" y="124" width="18" height="14" rx="2" fill="#122331"/>
+<text x="158" y="115" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="10.3" font-weight="700" text-anchor="middle">Echo</text>
+<rect x="154.8" y="124" width="6.4" height="42" rx="1" fill="url(#brass)"/>
+<rect x="149" y="124" width="18" height="14" rx="2" fill="#122331"/>
+<text x="189" y="115" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="10.3" font-weight="700" text-anchor="middle">GND</text>
+<rect x="185.8" y="124" width="6.4" height="42" rx="1" fill="url(#brass)"/>
+<rect x="180" y="124" width="18" height="14" rx="2" fill="#122331"/>
+<path d="M88 120 L197 120" fill="none" stroke="#BBD1D7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="buzzer" transform="matrix(1 0.036 -0.1 0.855 435.377 387)">
+<rect x="0" y="10" width="171" height="110" rx="8" fill="#0B395E" stroke="#0A385A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="171" height="111" rx="8" fill="url(#blueBoard)" stroke="#114670" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="38.8" y="106" width="4.4" height="47" rx="1" fill="url(#brass)"/>
+<rect x="34.4" y="104" width="13" height="15" rx="1.8" fill="url(#plastic)"/>
+<rect x="52.3" y="106" width="4.4" height="47" rx="1" fill="url(#brass)"/>
+<rect x="47.9" y="104" width="13" height="15" rx="1.8" fill="url(#plastic)"/>
+<rect x="65.8" y="106" width="4.4" height="47" rx="1" fill="url(#brass)"/>
+<rect x="61.4" y="104" width="13" height="15" rx="1.8" fill="url(#plastic)"/>
+<ellipse cx="13" cy="16" rx="8" ry="8" fill="#E1B063"/>
+<ellipse cx="13" cy="16" rx="5" ry="5" fill="#3D5F6A"/>
+<ellipse cx="158" cy="98" rx="7" ry="7" fill="#E1B063"/>
+<ellipse cx="158" cy="98" rx="4.5" ry="4.5" fill="#3D5F6A"/>
+<rect x="117" y="11" width="26" height="9" rx="2" fill="#182D3D" stroke="#FFFFFF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="117" y="11" width="4" height="9" rx="1" fill="url(#shield)"/>
+<rect x="139" y="11" width="4" height="9" rx="1" fill="url(#shield)"/>
+<rect x="117" y="27" width="26" height="9" rx="2" fill="#182D3D" stroke="#FFFFFF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="117" y="27" width="4" height="9" rx="1" fill="url(#shield)"/>
+<rect x="139" y="27" width="4" height="9" rx="1" fill="url(#shield)"/>
+<rect x="117" y="43" width="26" height="9" rx="2" fill="#182D3D" stroke="#FFFFFF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="117" y="43" width="4" height="9" rx="1" fill="url(#shield)"/>
+<rect x="139" y="43" width="4" height="9" rx="1" fill="url(#shield)"/>
+<text x="132" y="81" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="13" font-weight="700" text-anchor="middle">MH-FMD</text>
+<path d="M12 10 h101 v40 a50.5 28 0 0 1 -101 0Z" fill="url(#plastic)" stroke="#0D1E29" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="62.5" cy="10" rx="50.5" ry="28" fill="#1F313C" stroke="#40535C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="62.5" cy="9" rx="43" ry="22" fill="#263A45" stroke="#131F28" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="62.5" cy="8" rx="12" ry="6" fill="#071219" stroke="#556975" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 6 h10 M30 1 v10" fill="none" stroke="#E2E7E4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 97 L84 97" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="matrix(1 0 0 1 636.577 375)">
+<rect x="-2.6" y="0" width="5.2" height="133" rx="1.8" fill="url(#polished)" stroke="#8497A0" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 0 27.5)">
+<rect x="-10" y="0" width="20" height="78" rx="9" fill="url(#resistor)" stroke="#917554" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-10" y="12" width="20" height="7" rx="0.9" fill="#774020"/>
+<rect x="-10" y="26" width="20" height="7" rx="0.9" fill="#242C30"/>
+<rect x="-10" y="40" width="20" height="7" rx="0.9" fill="#EA7620"/>
+<rect x="-10" y="61" width="20" height="7" rx="0.9" fill="#BE8E32"/>
+<rect x="-6" y="5" width="2" height="65" rx="1" fill="#FFFFFF" opacity="0.22"/>
+</g>
+</g>
+<g transform="matrix(1 0 0 1 677.077 375)">
+<rect x="-2.6" y="0" width="5.2" height="133" rx="1.8" fill="url(#polished)" stroke="#8497A0" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 0 27.5)">
+<rect x="-10" y="0" width="20" height="78" rx="9" fill="url(#resistor)" stroke="#917554" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-10" y="12" width="20" height="7" rx="0.9" fill="#C63625"/>
+<rect x="-10" y="26" width="20" height="7" rx="0.9" fill="#242C30"/>
+<rect x="-10" y="40" width="20" height="7" rx="0.9" fill="#EA7620"/>
+<rect x="-10" y="61" width="20" height="7" rx="0.9" fill="#BE8E32"/>
+<rect x="-6" y="5" width="2" height="65" rx="1" fill="#FFFFFF" opacity="0.22"/>
+</g>
+</g>
+<g transform="matrix(1 0 0 1 744.577 394)">
+<rect x="-2.6" y="0" width="5.2" height="133" rx="1.8" fill="url(#polished)" stroke="#8497A0" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 0 27.5)">
+<rect x="-10" y="0" width="20" height="78" rx="9" fill="url(#resistor)" stroke="#917554" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-10" y="12" width="20" height="7" rx="0.9" fill="#C63625"/>
+<rect x="-10" y="26" width="20" height="7" rx="0.9" fill="#C63625"/>
+<rect x="-10" y="40" width="20" height="7" rx="0.9" fill="#774020"/>
+<rect x="-10" y="61" width="20" height="7" rx="0.9" fill="#BE8E32"/>
+<rect x="-6" y="5" width="2" height="65" rx="1" fill="#FFFFFF" opacity="0.22"/>
+</g>
+</g>
+<g transform="matrix(1 0 0 1 785.077 394)">
+<rect x="-2.6" y="0" width="5.2" height="133" rx="1.8" fill="url(#polished)" stroke="#8497A0" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 0 27.5)">
+<rect x="-10" y="0" width="20" height="78" rx="9" fill="url(#resistor)" stroke="#917554" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-10" y="12" width="20" height="7" rx="0.9" fill="#C63625"/>
+<rect x="-10" y="26" width="20" height="7" rx="0.9" fill="#C63625"/>
+<rect x="-10" y="40" width="20" height="7" rx="0.9" fill="#774020"/>
+<rect x="-10" y="61" width="20" height="7" rx="0.9" fill="#BE8E32"/>
+<rect x="-6" y="5" width="2" height="65" rx="1" fill="#FFFFFF" opacity="0.22"/>
+</g>
+</g>
+<g transform="matrix(1 0 0 1 825.577 394)">
+<rect x="-2.6" y="0" width="5.2" height="133" rx="1.8" fill="url(#polished)" stroke="#8497A0" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 0 27.5)">
+<rect x="-10" y="0" width="20" height="78" rx="9" fill="url(#resistor)" stroke="#917554" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-10" y="12" width="20" height="7" rx="0.9" fill="#C63625"/>
+<rect x="-10" y="26" width="20" height="7" rx="0.9" fill="#C63625"/>
+<rect x="-10" y="40" width="20" height="7" rx="0.9" fill="#774020"/>
+<rect x="-10" y="61" width="20" height="7" rx="0.9" fill="#BE8E32"/>
+<rect x="-6" y="5" width="2" height="65" rx="1" fill="#FFFFFF" opacity="0.22"/>
+</g>
+</g>
+<path d="M623 359 L623 350 L689 350 L689 359" fill="none" stroke="#7C9EAA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M731 378 L731 369 L838 369 L838 378" fill="none" stroke="#7C9EAA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="656" y="546" fill="#A95813" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="19" font-weight="700" text-anchor="middle">分壓</text>
+<text x="785" y="565" fill="#A95813" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="19" font-weight="700" text-anchor="middle">限流</text>
+<g id="led" transform="matrix(1 0 0 1 803 168)">
+<rect x="-26.9" y="73" width="5.8" height="88" rx="1" fill="url(#polished)" stroke="#708992" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-10.9" y="73" width="5.8" height="103" rx="1" fill="url(#polished)" stroke="#708992" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="5.1" y="73" width="5.8" height="88" rx="1" fill="url(#polished)" stroke="#708992" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="21.1" y="73" width="5.8" height="88" rx="1" fill="url(#polished)" stroke="#708992" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-38 74 V39 A38 38 0 0 1 38 39 V74 Q0 90 -38 74Z" fill="url(#bulb)" stroke="#699CA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 0 0)" opacity="0.67">
+<rect x="-24" y="40" width="11" height="30" rx="3" fill="#DA7264"/>
+<rect x="-6" y="40" width="11" height="30" rx="3" fill="#35ABA0"/>
+<rect x="12" y="40" width="11" height="30" rx="3" fill="#478CC4"/>
+</g>
+<ellipse cx="-18" cy="24" rx="8" ry="14" fill="#FFFFFF" opacity="0.87"/>
+<rect x="-44" y="71" width="88" height="15" rx="6" fill="url(#bulb)" stroke="#6C9DA3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-34 76 L27 76" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M779 331 L779 363" fill="none" stroke="#7C9EAA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M827 331 L827 363" fill="none" stroke="#7C9EAA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<g id="processor" transform="matrix(1 0.04 -0.215 0.778 945.413 288)">
+<rect x="27.5" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="27.5" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="41" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="41" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="54.5" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="54.5" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="68" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="68" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="81.5" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="81.5" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="95" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="95" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="108.5" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="108.5" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="122" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="122" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="135.5" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="135.5" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="149" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="149" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="162.5" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="162.5" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="176" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="176" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="189.5" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="189.5" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="203" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="203" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="216.5" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="216.5" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="230" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="230" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="243.5" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="243.5" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="257" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="257" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="270.5" y="15" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="270.5" y="172.5" width="5" height="45" rx="1" fill="url(#brass)" stroke="#B0894C" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="8" width="304" height="187.5" rx="9" fill="#0A1822" stroke="#071721" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="0" width="304" height="187.5" rx="9" fill="#1D2C35" stroke="#3B535F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="12" cy="14" rx="7" ry="7" fill="#B8CBCE"/>
+<ellipse cx="12" cy="14" rx="4" ry="4" fill="#E0ECEC"/>
+<ellipse cx="12" cy="173.5" rx="7" ry="7" fill="#B8CBCE"/>
+<ellipse cx="12" cy="173.5" rx="4" ry="4" fill="#E0ECEC"/>
+<ellipse cx="292" cy="14" rx="7" ry="7" fill="#B8CBCE"/>
+<ellipse cx="292" cy="14" rx="4" ry="4" fill="#E0ECEC"/>
+<ellipse cx="292" cy="173.5" rx="7" ry="7" fill="#B8CBCE"/>
+<ellipse cx="292" cy="173.5" rx="4" ry="4" fill="#E0ECEC"/>
+<rect x="24.35" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="30" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="30" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="37.85" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="43.5" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="43.5" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="51.35" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="57" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="57" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="64.85" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="70.5" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="70.5" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="78.35" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="84" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="84" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="91.85" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="97.5" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="97.5" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="105.35" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="111" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="111" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="118.85" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="124.5" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="124.5" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="132.35" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="138" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="138" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="145.85" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="151.5" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="151.5" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="159.35" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="165" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="165" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="172.85" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="178.5" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="178.5" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="186.35" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="192" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="192" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="199.85" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="205.5" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="205.5" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="213.35" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="219" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="219" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="226.85" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="232.5" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="232.5" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="240.35" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="246" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="246" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="253.85" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="259.5" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="259.5" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="267.35" y="9.35" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="273" cy="15" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="273" cy="15" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="24.35" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="30" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="30" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="37.85" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="43.5" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="43.5" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="51.35" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="57" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="57" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="64.85" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="70.5" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="70.5" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="78.35" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="84" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="84" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="91.85" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="97.5" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="97.5" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="105.35" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="111" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="111" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="118.85" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="124.5" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="124.5" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="132.35" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="138" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="138" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="145.85" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="151.5" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="151.5" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="159.35" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="165" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="165" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="172.85" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="178.5" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="178.5" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="186.35" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="192" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="192" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="199.85" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="205.5" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="205.5" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="213.35" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="219" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="219" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="226.85" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="232.5" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="232.5" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="240.35" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="246" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="246" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="253.85" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="259.5" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="259.5" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<rect x="267.35" y="166.85" width="11.3" height="11.3" rx="1.5" fill="#9EACAE"/>
+<ellipse cx="273" cy="172.5" rx="4.2" ry="4.2" fill="#F0C272"/>
+<ellipse cx="273" cy="172.5" rx="2.3" ry="2.3" fill="#4F4734"/>
+<path d="M133 55 h18 l12 -6 h36" fill="none" stroke="#41605F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="55" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="83" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="108" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="145" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="178" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="239" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<path d="M133 65 h18 l12 -4 h36" fill="none" stroke="#41605F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="57.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="85.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="110.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="147.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="180.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="241.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<path d="M133 75 h18 l12 -2 h36" fill="none" stroke="#41605F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="88" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="113" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="150" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="183" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="244" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<path d="M133 85 h18 l12 0 h36" fill="none" stroke="#41605F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="62.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="90.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="115.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="152.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="185.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="246.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<path d="M133 95 h18 l12 2 h36" fill="none" stroke="#41605F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="65" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="93" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="118" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="155" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="188" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="249" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<path d="M133 105 h18 l12 4 h36" fill="none" stroke="#41605F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="67.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="95.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="120.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="157.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="190.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="251.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<path d="M133 115 h18 l12 6 h36" fill="none" stroke="#41605F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="70" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="98" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="123" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="160" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="193" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="254" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<path d="M133 125 h18 l12 8 h36" fill="none" stroke="#41605F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="72.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="100.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="125.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="162.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="195.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="256.5" y="23" width="1.6" height="6" rx="0" fill="#A8BABC"/>
+<rect x="0" y="36" width="146" height="116" rx="3" fill="#163B37" stroke="#859D9E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="53" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="60.5" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="68" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="75.5" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="83" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="90.5" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="98" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="105.5" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="113" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="120.5" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="128" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="135.5" y="34" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="53" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="60.5" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="68" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="75.5" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="83" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="90.5" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="98" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="105.5" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="113" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="120.5" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="128" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="135.5" y="148" width="4" height="6" rx="0" fill="url(#polished)"/>
+<rect x="144" y="49" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<rect x="144" y="57" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<rect x="144" y="65" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<rect x="144" y="73" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<rect x="144" y="81" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<rect x="144" y="89" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<rect x="144" y="97" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<rect x="144" y="105" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<rect x="144" y="113" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<rect x="144" y="121" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<rect x="144" y="129" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<rect x="144" y="137" width="5" height="4" rx="0.4" fill="url(#polished)"/>
+<path d="M36 46 H8 V57 H30 V70 H8 V85 H30 V98 H8 V112 H30 V125 H8 V141 H44" fill="none" stroke="#D5A254" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 46 L40 130 L47 130" fill="none" stroke="#D5A254" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="45" width="95" height="101" rx="4" fill="#83969D"/>
+<rect x="44" y="41" width="95" height="101" rx="4" fill="url(#shield)" stroke="#DAE3E7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M49 68 V47 H68 M115 137 H133 V113" fill="none" stroke="#F9FBFC" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="91" y="85" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="12" font-weight="700" text-anchor="middle">ESPRESSIF</text>
+<text x="91" y="105" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="9.1" font-weight="700" text-anchor="middle">ESP-WROOM-32</text>
+<path d="M58 119 L123 119" fill="none" stroke="#8BA3AF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="191" y="66" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="191" y="112" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="174" y="82" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="220" y="82" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="195.5" y="66" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="195.5" y="112" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="174" y="86.5" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="220" y="86.5" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="200" y="66" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="200" y="112" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="174" y="91" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="220" y="91" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="204.5" y="66" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="204.5" y="112" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="174" y="95.5" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="220" y="95.5" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="209" y="66" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="209" y="112" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="174" y="100" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="220" y="100" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="213.5" y="66" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="213.5" y="112" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="174" y="104.5" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="220" y="104.5" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="218" y="66" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="218" y="112" width="2.4" height="13" rx="0" fill="url(#shield)"/>
+<rect x="174" y="109" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="220" y="109" width="13" height="2.4" rx="0" fill="url(#shield)"/>
+<rect x="182" y="73" width="43" height="43" rx="3" fill="#0B1923" stroke="#516674" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="188" cy="79" rx="2" ry="2" fill="#ABBCBE"/>
+<text x="204" y="99" fill="#A7BAC1" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="9" font-weight="700" text-anchor="middle">CP2102</text>
+<rect x="155" y="36" width="14" height="8" rx="1" fill="url(#polished)"/>
+<rect x="158" y="36" width="8" height="8" rx="0.6" fill="#987750"/>
+<rect x="155" y="54" width="14" height="8" rx="1" fill="url(#polished)"/>
+<rect x="158" y="54" width="8" height="8" rx="0.6" fill="#987750"/>
+<rect x="158" y="131" width="14" height="8" rx="1" fill="url(#polished)"/>
+<rect x="161" y="131" width="8" height="8" rx="0.6" fill="#987750"/>
+<rect x="226" y="66" width="14" height="8" rx="1" fill="url(#polished)"/>
+<rect x="229" y="66" width="8" height="8" rx="0.6" fill="#987750"/>
+<rect x="226" y="118" width="14" height="8" rx="1" fill="url(#polished)"/>
+<rect x="229" y="118" width="8" height="8" rx="0.6" fill="#987750"/>
+<rect x="198" y="140" width="14" height="8" rx="1" fill="url(#polished)"/>
+<rect x="201" y="140" width="8" height="8" rx="0.6" fill="#987750"/>
+<rect x="162" y="96" width="14" height="8" rx="1" fill="url(#polished)"/>
+<rect x="165" y="96" width="8" height="8" rx="0.6" fill="#987750"/>
+<rect x="201" y="38" width="14" height="8" rx="1" fill="url(#polished)"/>
+<rect x="204" y="38" width="8" height="8" rx="0.6" fill="#987750"/>
+<rect x="252" y="33" width="32" height="28" rx="2" fill="url(#shield)" stroke="#E1EEF4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="268" cy="47" rx="10.5" ry="10.5" fill="#263342" stroke="#0A1A28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="245" y="51" fill="#E2E7E5" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="10.5" font-weight="700" text-anchor="end">EN</text>
+<rect x="252" y="126" width="32" height="28" rx="2" fill="url(#shield)" stroke="#E1EEF4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="268" cy="140" rx="10.5" ry="10.5" fill="#263342" stroke="#0A1A28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="245" y="144" fill="#E2E7E5" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="10.5" font-weight="700" text-anchor="end">BOOT</text>
+<rect x="262" y="72" width="48" height="44" rx="4" fill="url(#shield)" stroke="#536A7C" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="275" y="80" width="14" height="5" rx="1" fill="#7791A0"/>
+<rect x="275" y="104" width="14" height="5" rx="1" fill="#7791A0"/>
+<rect x="303" y="72" width="9" height="44" rx="2" fill="#8596A1"/>
+<rect x="306" y="77" width="6" height="35" rx="1" fill="#192D3A"/>
+<text x="188" y="166" fill="#E2EAE6" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="11" font-weight="700" text-anchor="middle">ESP32-S</text>
+</g>
+<g id="usb" transform="matrix(1 0 0 1 0 0)">
+<path d="M1311.2024999999999 373.612 C1326 380 1321 540 1238 540 H1180" fill="none" stroke="#26394B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1311.2024999999999 370.612 C1323 378 1319 537 1238 537 H1180" fill="none" stroke="#536B7A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0.04 -0.215 0.778 1255.202 373.612)">
+<rect x="0" y="-12" width="30" height="24" rx="3" fill="url(#polished)" stroke="#6B808B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="6" y="-8" width="8" height="3" rx="0" fill="#738391"/>
+<rect x="6" y="5" width="8" height="3" rx="0" fill="#738391"/>
+<rect x="23" y="-20" width="46" height="40" rx="5" fill="url(#plastic)" stroke="#152937" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="66" y="-12" width="3" height="24" rx="1" fill="#182733"/>
+<rect x="70" y="-12" width="3" height="24" rx="1" fill="#182733"/>
+<rect x="74" y="-12" width="3" height="24" rx="1" fill="#182733"/>
+<rect x="78" y="-12" width="3" height="24" rx="1" fill="#182733"/>
+</g>
+<g transform="matrix(1 0.055 0 1 1078 533)">
+<rect x="0" y="-20" width="45" height="40" rx="3" fill="url(#shield)" stroke="#647783" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="11" y="-12" width="9" height="6" rx="1" fill="#43545F"/>
+<rect x="11" y="6" width="9" height="6" rx="1" fill="#43545F"/>
+<rect x="37" y="-26" width="63" height="52" rx="7" fill="#233845" stroke="#132C40" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="99" y="-14" width="23" height="28" rx="2" fill="url(#plastic)"/>
+<path d="M50 0 H86 M64 0 l6 -9 h8 M61 0 l6 9 h7" fill="none" stroke="#C6D4DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="50" cy="0" rx="3" ry="3" fill="#C5D9DE"/>
+<ellipse cx="78" cy="-9" rx="2.8" ry="2.8" fill="#D6E2EB"/>
+<rect x="73" y="6" width="6" height="6" rx="1" fill="#DBE7EC"/>
+<path d="M88 0 L82 -4 L82 4Z" fill="#BCD0D7"/>
+</g>
+</g>
+<g id="jumpers" transform="matrix(1 0.04 -0.17 1 932 742)">
+<path d="M76.28 79 C161 82 168 171 280 124 Q323 94 335 93" fill="none" stroke="#4A6772" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76.28 79 C161 82 168 171 280 124 Q323 94 335 93" fill="none" stroke="#3667AC" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 22.28 79)">
+<rect x="0" y="-2.5" width="22" height="5" rx="1" fill="url(#brass)"/>
+<rect x="22" y="-6" width="35" height="12" rx="2" fill="#1D3543"/>
+<rect x="25" y="-3.5" width="21" height="2" rx="0" fill="#597383"/>
+</g>
+<g transform="matrix(-1 0 0 -1 390 93)">
+<rect x="0" y="-2.5" width="22" height="5" rx="1" fill="url(#brass)"/>
+<rect x="22" y="-6" width="35" height="12" rx="2" fill="#1D3543"/>
+<rect x="25" y="-3.5" width="21" height="2" rx="0" fill="#597383"/>
+</g>
+<path d="M71.52000000000001 62 C161 65 168 154 280 107 Q323 77 335 76" fill="none" stroke="#4A6772" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M71.52000000000001 62 C161 65 168 154 280 107 Q323 77 335 76" fill="none" stroke="#168B83" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 17.52 62)">
+<rect x="0" y="-2.5" width="22" height="5" rx="1" fill="url(#brass)"/>
+<rect x="22" y="-6" width="35" height="12" rx="2" fill="#1D3543"/>
+<rect x="25" y="-3.5" width="21" height="2" rx="0" fill="#597383"/>
+</g>
+<g transform="matrix(-1 0 0 -1 390 76)">
+<rect x="0" y="-2.5" width="22" height="5" rx="1" fill="url(#brass)"/>
+<rect x="22" y="-6" width="35" height="12" rx="2" fill="#1D3543"/>
+<rect x="25" y="-3.5" width="21" height="2" rx="0" fill="#597383"/>
+</g>
+<path d="M66.76 45 C161 48 168 137 280 90 Q323 60 335 59" fill="none" stroke="#4A6772" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M66.76 45 C161 48 168 137 280 90 Q323 60 335 59" fill="none" stroke="#E1B348" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 12.76 45)">
+<rect x="0" y="-2.5" width="22" height="5" rx="1" fill="url(#brass)"/>
+<rect x="22" y="-6" width="35" height="12" rx="2" fill="#1D3543"/>
+<rect x="25" y="-3.5" width="21" height="2" rx="0" fill="#597383"/>
+</g>
+<g transform="matrix(-1 0 0 -1 390 59)">
+<rect x="0" y="-2.5" width="22" height="5" rx="1" fill="url(#brass)"/>
+<rect x="22" y="-6" width="35" height="12" rx="2" fill="#1D3543"/>
+<rect x="25" y="-3.5" width="21" height="2" rx="0" fill="#597383"/>
+</g>
+<path d="M62 28 C161 31 168 120 280 73 Q323 43 335 42" fill="none" stroke="#4A6772" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 28 C161 31 168 120 280 73 Q323 43 335 42" fill="none" stroke="#D46645" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 8 28)">
+<rect x="0" y="-2.5" width="22" height="5" rx="1" fill="url(#brass)"/>
+<rect x="22" y="-6" width="35" height="12" rx="2" fill="#1D3543"/>
+<rect x="25" y="-3.5" width="21" height="2" rx="0" fill="#597383"/>
+</g>
+<g transform="matrix(-1 0 0 -1 390 42)">
+<rect x="0" y="-2.5" width="22" height="5" rx="1" fill="url(#brass)"/>
+<rect x="22" y="-6" width="35" height="12" rx="2" fill="#1D3543"/>
+<rect x="25" y="-3.5" width="21" height="2" rx="0" fill="#597383"/>
+</g>
+</g>
+<path d="M365 168 L404 168 L452 200" fill="none" stroke="#FAFCFE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M365 168 L404 168 L452 200" fill="none" stroke="#597784" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="452" cy="200" rx="5.7" ry="5.7" fill="#006F70" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M343 382 L399 382 L440 410" fill="none" stroke="#FAFCFE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M343 382 L399 382 L440 410" fill="none" stroke="#597784" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="440" cy="410" rx="5.7" ry="5.7" fill="#006F70" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M331 559 L396 559 L577 559 L637 497" fill="none" stroke="#FAFCFE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M331 559 L396 559 L577 559 L637 497" fill="none" stroke="#597784" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="637" cy="497" rx="5.7" ry="5.7" fill="#006F70" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318 774 L374 774 L421 800" fill="none" stroke="#FAFCFE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318 774 L374 774 L421 800" fill="none" stroke="#597784" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="421" cy="800" rx="5.7" ry="5.7" fill="#006F70" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1355 160 L918 160 L838 204" fill="none" stroke="#FAFCFE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1355 160 L918 160 L838 204" fill="none" stroke="#597784" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="838" cy="204" rx="5.7" ry="5.7" fill="#006F70" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1355 320 L1314 320 L1215 302" fill="none" stroke="#FAFCFE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1355 320 L1314 320 L1215 302" fill="none" stroke="#597784" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1215" cy="302" rx="5.7" ry="5.7" fill="#006F70" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1355 536 L1266 536" fill="none" stroke="#FAFCFE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1355 536 L1266 536" fill="none" stroke="#597784" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1266" cy="536" rx="5.7" ry="5.7" fill="#006F70" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1355 755 L1322 755 L1284 803" fill="none" stroke="#FAFCFE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1355 755 L1322 755 L1284 803" fill="none" stroke="#597784" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1284" cy="803" rx="5.7" ry="5.7" fill="#006F70" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="72" cy="168" rx="18" ry="18" fill="#006F70"/>
+<text x="72" y="175" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="20" font-weight="700" text-anchor="middle" data-max="34">01</text>
+<text x="102" y="177" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="26" font-weight="700" text-anchor="start" data-max="295">超音波感測器 × 1</text>
+<text x="54" y="218" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="349">HC-SR04，直接放在桌面，無外殼</text>
+<text x="54" y="251" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">VCC 接 5 V，GND 接 GND</text>
+<text x="54" y="284" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">Trig 接 GPIO26（3.3 V）</text>
+<text x="54" y="317" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">Echo 分壓至約 3.33 V 接 GPIO27</text>
+<ellipse cx="72" cy="382" rx="18" ry="18" fill="#006F70"/>
+<text x="72" y="389" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="20" font-weight="700" text-anchor="middle" data-max="34">02</text>
+<text x="102" y="391" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="26" font-weight="700" text-anchor="start" data-max="295">無源蜂鳴器 × 1</text>
+<text x="54" y="432" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="349">MH-FMD，低電位觸發</text>
+<text x="54" y="465" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">VCC 接 3.3 V，GND 接 GND</text>
+<text x="54" y="498" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">I/O 接 GPIO25（PWM）</text>
+<ellipse cx="72" cy="559" rx="18" ry="18" fill="#006F70"/>
+<text x="72" y="566" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="20" font-weight="700" text-anchor="middle" data-max="34">03</text>
+<text x="102" y="568" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="26" font-weight="700" text-anchor="start" data-max="295">電阻 × 5</text>
+<text x="54" y="609" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="349">分壓用 10 kΩ、20 kΩ 各 1 顆</text>
+<text x="54" y="642" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">Echo 經 10 kΩ 接到 GPIO27</text>
+<text x="54" y="675" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">同一接點經 20 kΩ 接到 GND</text>
+<text x="54" y="708" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">RGB 各串 220 Ω，共 3 顆</text>
+<ellipse cx="72" cy="774" rx="18" ry="18" fill="#006F70"/>
+<text x="72" y="781" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="20" font-weight="700" text-anchor="middle" data-max="34">04</text>
+<text x="102" y="783" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="26" font-weight="700" text-anchor="start" data-max="295">麵包板 × 1</text>
+<text x="54" y="824" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="349">全尺寸免焊麵包板</text>
+<text x="54" y="857" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">開發板、燈、蜂鳴器和電阻</text>
+<text x="54" y="890" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">插在板上，所有元件共地</text>
+<ellipse cx="1388" cy="160" rx="18" ry="18" fill="#006F70"/>
+<text x="1388" y="167" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="20" font-weight="700" text-anchor="middle" data-max="34">05</text>
+<text x="1418" y="169" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="26" font-weight="700" text-anchor="start" data-max="295">RGB 全彩 LED × 1</text>
+<text x="1370" y="210" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="349">共陰極，控制電壓 3.3 V</text>
+<text x="1370" y="243" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">R 接 GPIO23，G 接 GPIO22</text>
+<text x="1370" y="276" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">B 接 GPIO21，K 接 GND</text>
+<ellipse cx="1388" cy="320" rx="18" ry="18" fill="#006F70"/>
+<text x="1388" y="327" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="20" font-weight="700" text-anchor="middle" data-max="34">06</text>
+<text x="1418" y="329" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="26" font-weight="700" text-anchor="start" data-max="295">ESP32-S 開發板 × 1</text>
+<text x="1370" y="370" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="349">ESP-WROOM-32，38 腳</text>
+<text x="1370" y="403" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">由 Micro-USB 輸入 5 V</text>
+<text x="1370" y="436" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">GPIO 訊號為 3.3 V</text>
+<ellipse cx="1388" cy="536" rx="18" ry="18" fill="#006F70"/>
+<text x="1388" y="543" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="20" font-weight="700" text-anchor="middle" data-max="34">07</text>
+<text x="1418" y="545" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="26" font-weight="700" text-anchor="start" data-max="295">USB 傳輸線 × 1</text>
+<text x="1370" y="586" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="349">USB-A 對 Micro-USB</text>
+<text x="1370" y="619" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">電腦提供 5 V 電源</text>
+<text x="1370" y="652" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">同一條線用於燒錄與除錯</text>
+<ellipse cx="1388" cy="755" rx="18" ry="18" fill="#006F70"/>
+<text x="1388" y="762" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="20" font-weight="700" text-anchor="middle" data-max="34">08</text>
+<text x="1418" y="764" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="26" font-weight="700" text-anchor="start" data-max="295">杜邦線 × 1 組</text>
+<text x="1370" y="805" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="349">連接訊號、電源與共地端</text>
+<text x="1370" y="838" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="349">圖中只畫出部分接線</text>
+<path d="M54 916 L1706 916" fill="none" stroke="#CAD9DF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="55" y="940" width="6" height="24" rx="3" fill="#006F70"/>
+<text x="76" y="961" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="1370">開發板與提醒元件插在麵包板上，感測器獨立放在桌面。虛線表示裝配方向，實際接線請見表 3-1。</text>
+<text x="1706" y="960" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="20" font-weight="700" text-anchor="end" data-max="225">裝配示意  /  非等比例</text>
+</svg>

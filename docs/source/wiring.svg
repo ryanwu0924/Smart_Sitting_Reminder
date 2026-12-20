@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1760 990" width="1760" height="990" role="img" aria-labelledby="title description">
+<title id="title">表 3-1　硬體接線表</title><desc id="description">列出控制板、感測器、共陰極 RGB LED、蜂鳴器的腳位與工作電壓。右側放大 Echo 電阻分壓接點。</desc>
+<defs></defs>
+<rect x="0" y="0" width="1760" height="990" rx="0" fill="#FCFDFE"/>
+<rect x="0" y="0" width="1760" height="9" rx="0" fill="#006F70"/>
+<rect x="54" y="37" width="122" height="51" rx="10" fill="#006F70"/>
+<text x="115" y="72" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="25" font-weight="700" text-anchor="middle" data-max="108">表 3-1</text>
+<text x="200" y="76" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="44" font-weight="700" text-anchor="start">硬體接線表</text>
+<ellipse cx="1406" cy="62" rx="7.4" ry="7.4" fill="#19967C"/>
+<ellipse cx="1429" cy="62" rx="7.4" ry="7.4" fill="#E6AA31"/>
+<ellipse cx="1452" cy="62" rx="7.4" ry="7.4" fill="#CF5E4D"/>
+<text x="1476" y="71" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="29" font-weight="700" text-anchor="start">智慧久坐提醒器</text>
+<path d="M54 111 L1706 111" fill="none" stroke="#CAD9DF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="54" y="145" width="1122" height="730" rx="11" fill="#FFFFFF" stroke="#CAD9DF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="54" y="145" width="1122" height="58" rx="10" fill="#102E43"/>
+<rect x="54" y="167" width="1122" height="36" rx="0" fill="#102E43"/>
+<text x="72" y="184" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="23" font-weight="700" text-anchor="start" data-max="175">元件</text>
+<text x="272" y="184" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="23" font-weight="700" text-anchor="start" data-max="113">元件腳位</text>
+<text x="410" y="184" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="23" font-weight="700" text-anchor="start" data-max="148">ESP32 腳位</text>
+<text x="583" y="184" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="23" font-weight="700" text-anchor="start" data-max="162">電壓</text>
+<text x="770" y="184" fill="#FFFFFF" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="23" font-weight="700" text-anchor="start" data-max="399">備註</text>
+<text x="72" y="239" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="24" font-weight="700" text-anchor="start" data-max="174">電腦 USB</text>
+<text x="272" y="239" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="112">供電線</text>
+<text x="410" y="239" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">Micro-USB</text>
+<text x="583" y="239" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="161">5 V</text>
+<text x="770" y="239" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="400" text-anchor="start" data-max="398">使用 USB 線供電</text>
+<rect x="55" y="259" width="1120" height="56" rx="0" fill="#F2F7F9"/>
+<path d="M54 259 L1176 259" fill="none" stroke="#B7CDD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="295" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="24" font-weight="700" text-anchor="start" data-max="174">HC-SR04</text>
+<text x="272" y="295" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="112">VCC</text>
+<text x="410" y="295" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">5V</text>
+<text x="583" y="295" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="161">5 V</text>
+<text x="770" y="295" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="400" text-anchor="start" data-max="398">由開發板供電</text>
+<rect x="55" y="315" width="1120" height="56" rx="0" fill="#F2F7F9"/>
+<path d="M254 315 L1176 315" fill="none" stroke="#D5E2E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="272" y="351" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="112">Trig</text>
+<text x="410" y="351" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">GPIO26</text>
+<text x="583" y="351" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="161">3.3 V</text>
+<text x="770" y="351" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="400" text-anchor="start" data-max="398">輸出 10 μs 觸發脈波</text>
+<rect x="55" y="371" width="1120" height="56" rx="0" fill="#F2F7F9"/>
+<rect x="254" y="371" width="921" height="56" rx="0" fill="#FFF3DF"/>
+<path d="M254 371 L1176 371" fill="none" stroke="#D5E2E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="272" y="407" fill="#844513" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="112">Echo</text>
+<text x="410" y="407" fill="#844513" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">GPIO27</text>
+<text x="583" y="407" fill="#844513" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="161">5 V → 約 3.3 V</text>
+<text x="770" y="407" fill="#844513" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="700" text-anchor="start" data-max="398">經分壓後輸入，接法見右圖</text>
+<rect x="55" y="427" width="1120" height="56" rx="0" fill="#F2F7F9"/>
+<path d="M254 427 L1176 427" fill="none" stroke="#D5E2E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="272" y="463" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="112">GND</text>
+<text x="410" y="463" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">GND</text>
+<text x="583" y="463" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="161">0 V</text>
+<text x="770" y="463" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="400" text-anchor="start" data-max="398">感測器與分壓電阻共地</text>
+<path d="M54 483 L1176 483" fill="none" stroke="#B7CDD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="519" fill="#245B95" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="24" font-weight="700" text-anchor="start" data-max="174">RGB LED</text>
+<ellipse cx="274" cy="511" rx="6" ry="6" fill="#DB564A"/>
+<text x="287" y="519" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="97">R（紅）</text>
+<text x="410" y="519" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">GPIO23</text>
+<text x="583" y="519" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="161">3.3 V</text>
+<text x="770" y="519" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="400" text-anchor="start" data-max="398">紅光腳串聯 220 Ω</text>
+<path d="M254 539 L1176 539" fill="none" stroke="#D5E2E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="274" cy="567" rx="6" ry="6" fill="#0C966A"/>
+<text x="287" y="575" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="97">G（綠）</text>
+<text x="410" y="575" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">GPIO22</text>
+<text x="583" y="575" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="161">3.3 V</text>
+<text x="770" y="575" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="400" text-anchor="start" data-max="398">綠光腳串聯 220 Ω</text>
+<path d="M254 595 L1176 595" fill="none" stroke="#D5E2E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="274" cy="623" rx="6" ry="6" fill="#3978C8"/>
+<text x="287" y="631" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="97">B（藍）</text>
+<text x="410" y="631" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">GPIO21</text>
+<text x="583" y="631" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="161">3.3 V</text>
+<text x="770" y="631" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="400" text-anchor="start" data-max="398">藍光腳串聯 220 Ω</text>
+<path d="M254 651 L1176 651" fill="none" stroke="#D5E2E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="272" y="687" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="112">K（共陰）</text>
+<text x="410" y="687" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">GND</text>
+<text x="583" y="687" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="161">0 V</text>
+<text x="770" y="687" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="400" text-anchor="start" data-max="398">共陰極直接接地</text>
+<rect x="55" y="707" width="1120" height="56" rx="0" fill="#F2F7F9"/>
+<path d="M54 707 L1176 707" fill="none" stroke="#B7CDD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="743" fill="#A95813" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="24" font-weight="700" text-anchor="start" data-max="174">MH-FMD</text>
+<text x="272" y="743" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="112">VCC</text>
+<text x="410" y="743" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">3V3</text>
+<text x="583" y="743" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="161">3.3 V</text>
+<text x="770" y="743" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="400" text-anchor="start" data-max="398">蜂鳴器模組電源</text>
+<rect x="55" y="763" width="1120" height="56" rx="0" fill="#F2F7F9"/>
+<path d="M254 763 L1176 763" fill="none" stroke="#D5E2E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="272" y="799" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="112">I/O</text>
+<text x="410" y="799" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">GPIO25</text>
+<text x="583" y="799" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="161">3.3 V</text>
+<text x="770" y="799" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="400" text-anchor="start" data-max="398">PWM 1000 Hz，靜音時輸出高電位</text>
+<rect x="55" y="819" width="1120" height="56" rx="0" fill="#F2F7F9"/>
+<path d="M254 819 L1176 819" fill="none" stroke="#D5E2E6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="272" y="855" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="112">GND</text>
+<text x="410" y="855" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="147">GND</text>
+<text x="583" y="855" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="161">0 V</text>
+<text x="770" y="855" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="400" text-anchor="start" data-max="398">與開發板共地</text>
+<path d="M254 203 L254 875" fill="none" stroke="#CDDBE1" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M392 203 L392 875" fill="none" stroke="#CDDBE1" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M565 203 L565 875" fill="none" stroke="#CDDBE1" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M752 203 L752 875" fill="none" stroke="#CDDBE1" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="54" y="204" width="5" height="54" rx="2" fill="#496575"/>
+<rect x="54" y="260" width="5" height="222" rx="2" fill="#006F70"/>
+<rect x="54" y="484" width="5" height="222" rx="2" fill="#245B95"/>
+<rect x="54" y="708" width="5" height="166" rx="2" fill="#A95813"/>
+<text x="72" y="552" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="700" text-anchor="start">共陰極</text>
+<text x="72" y="776" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="20" font-weight="700" text-anchor="start">無源蜂鳴器</text>
+<rect x="1208" y="145" width="498" height="480" rx="16" fill="#EEF7F6" stroke="#C7E4DF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1236" y="191" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="30" font-weight="700" text-anchor="start">Echo 分壓電路</text>
+<text x="1236" y="231" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="444">GPIO27 接在兩顆電阻的交會點。</text>
+<text x="1280" y="307" fill="#A95813" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="24" font-weight="700" text-anchor="middle">Echo</text>
+<text x="1280" y="385" fill="#A95813" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="middle">5 V</text>
+<ellipse cx="1280" cy="348" rx="6" ry="6" fill="#A95813"/>
+<path d="M1280 348 L1335 348" fill="none" stroke="#102E43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 1335 348)">
+<path d="M0 0 L18.167 0 L22.708 -10.264 L31.792 10.264 L40.875 -10.264 L49.958 10.264 L59.042 -10.264 L68.125 10.264 L77.208 -10.264 L86.292 10.264 L90.833 0 L109 0" fill="none" stroke="#102E43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1389" y="307" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="23" font-weight="700" text-anchor="middle">10 kΩ</text>
+<path d="M1444 348 L1473 348 L1473 389" fill="none" stroke="#102E43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1635 354.63 L1648 348 L1635 341.37Z" fill="#006F70" stroke="#006F70" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1473 348 L1640.2 348" fill="none" stroke="#006F70" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1600" y="307" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="24" font-weight="700" text-anchor="middle">GPIO27</text>
+<text x="1600" y="385" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="middle">約 3.33 V</text>
+<g transform="matrix(0 1 -1 0 1473 389)">
+<path d="M0 0 L15 0 L18.75 -8.475 L26.25 8.475 L33.75 -8.475 L41.25 8.475 L48.75 -8.475 L56.25 8.475 L63.75 -8.475 L71.25 8.475 L75 0 L90 0" fill="none" stroke="#102E43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1503" y="443" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="23" font-weight="700" text-anchor="start">20 kΩ</text>
+<path d="M1473 479 L1473 505" fill="none" stroke="#102E43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1450 505 L1496 505" fill="none" stroke="#102E43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1457 513 L1489 513" fill="none" stroke="#102E43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1464 521 L1482 521" fill="none" stroke="#102E43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1473" y="555" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="21" font-weight="700" text-anchor="middle">GND</text>
+<ellipse cx="1473" cy="348" rx="8" ry="8" fill="#006F70" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1236 570 L1678 570" fill="none" stroke="#BFDDD9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1457" y="606" fill="#006F70" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="24" font-weight="700" text-anchor="middle">5 V × 20 ÷ (10 + 20) ≈ 3.33 V</text>
+<text x="1211" y="681" fill="#102E43" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="28" font-weight="700" text-anchor="start">接線檢查</text>
+<ellipse cx="1222" cy="719" rx="5" ry="5" fill="#006F70"/>
+<text x="1240" y="727" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="463">改線前先拔掉 USB。</text>
+<ellipse cx="1222" cy="765" rx="5" ry="5" fill="#006F70"/>
+<text x="1240" y="773" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="463">Echo 必須先分壓再接 GPIO27。</text>
+<ellipse cx="1222" cy="811" rx="5" ry="5" fill="#006F70"/>
+<text x="1240" y="819" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="463">紅、綠、藍各用一顆 220 Ω 電阻。</text>
+<ellipse cx="1222" cy="857" rx="5" ry="5" fill="#006F70"/>
+<text x="1240" y="865" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="400" text-anchor="start" data-max="463">所有 GND 接在同一個地端。</text>
+<path d="M54 916 L1706 916" fill="none" stroke="#CAD9DF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="55" y="940" width="6" height="24" rx="3" fill="#006F70"/>
+<text x="76" y="961" fill="#223F52" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="22" font-weight="700" text-anchor="start" data-max="1370">表中 GPIO 以程式使用的編號標示。接線時請對照板上的腳位名稱，電阻不分方向。</text>
+<text x="1706" y="960" fill="#496575" font-family="Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="20" font-weight="700" text-anchor="end" data-max="225">ESP32-S  /  接線</text>
+</svg>
