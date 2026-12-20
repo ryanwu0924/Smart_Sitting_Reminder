@@ -1,0 +1,585 @@
+[
+  {
+    "id": "6ad7c3e9821f0001",
+    "type": "tab",
+    "label": "智慧久坐提醒器",
+    "disabled": false,
+    "info": "先部署，再按左側 1～5 的按鈕看離線範例。看板位於 /ui/ 的「智慧久坐提醒器」。\n\n實機請設定「接收 ESP32」的 Topic、Server 帳密與自動連線。只訂閱自己的學號。公開版不儲存帳密。",
+    "env": []
+  },
+  {
+    "id": "6ad7c3e9821f0002",
+    "type": "ui_tab",
+    "name": "智慧久坐提醒器",
+    "icon": "event_seat",
+    "order": 9,
+    "disabled": false,
+    "hidden": false
+  },
+  {
+    "id": "6ad7c3e9821f0003",
+    "type": "ui_group",
+    "name": "座位與提醒",
+    "tab": "6ad7c3e9821f0002",
+    "order": 1,
+    "disp": true,
+    "width": "6",
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "6ad7c3e9821f0004",
+    "type": "ui_group",
+    "name": "超音波測距",
+    "tab": "6ad7c3e9821f0002",
+    "order": 2,
+    "disp": true,
+    "width": "6",
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "6ad7c3e9821f0005",
+    "type": "mqtt-broker",
+    "name": "久坐提醒｜課堂 MQTT",
+    "broker": "mqtt.clearsky.idv.tw",
+    "port": "1883",
+    "clientid": "",
+    "autoConnect": false,
+    "usetls": false,
+    "protocolVersion": "4",
+    "keepalive": "60",
+    "cleansession": true,
+    "autoUnsubscribe": true,
+    "birthTopic": "",
+    "birthQos": "0",
+    "birthRetain": "false",
+    "birthPayload": "",
+    "birthMsg": {},
+    "closeTopic": "",
+    "closeQos": "0",
+    "closeRetain": "false",
+    "closePayload": "",
+    "closeMsg": {},
+    "willTopic": "",
+    "willQos": "0",
+    "willRetain": "false",
+    "willPayload": "",
+    "willMsg": {},
+    "userProps": "",
+    "sessionExpiry": ""
+  },
+  {
+    "id": "6ad7c3e9821f0006",
+    "type": "comment",
+    "z": "6ad7c3e9821f0001",
+    "name": "離線練習｜依序按左側按鈕",
+    "info": "範例只送到這個流程，不發布至 MQTT。按鈕在編輯器，不在儀表板。",
+    "x": 170,
+    "y": 60,
+    "wires": []
+  },
+  {
+    "id": "6ad7c3e9821f0007",
+    "type": "comment",
+    "z": "6ad7c3e9821f0001",
+    "name": "先檢查訊息，再送到看板",
+    "info": "先用 JSON 節點把文字轉成物件。只顯示自己的久坐主題與版本，連線自我測試訊息會被略過。",
+    "x": 480,
+    "y": 60,
+    "wires": []
+  },
+  {
+    "id": "6ad7c3e9821f0008",
+    "type": "comment",
+    "z": "6ad7c3e9821f0001",
+    "name": "看板｜開啟 /ui/ 查看",
+    "info": "左欄顯示已坐時間與紅燈進度。右欄顯示每筆距離與接收情況。",
+    "x": 940,
+    "y": 60,
+    "wires": []
+  },
+  {
+    "id": "6ad7c3e9821f000a",
+    "type": "inject",
+    "z": "6ad7c3e9821f0001",
+    "name": "1 入座　5 秒",
+    "props": [
+      {
+        "p": "payload"
+      },
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "demo",
+    "payload": "{\"event\":\"sitting\",\"mode\":\"test\",\"seq\":1,\"distance_cm\":44.5,\"sit_seconds\":5,\"status\":\"已入座\",\"color\":\"green\"}",
+    "payloadType": "str",
+    "x": 140,
+    "y": 120,
+    "wires": [
+      [
+        "6ad7c3e9821f0009"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f000b",
+    "type": "inject",
+    "z": "6ad7c3e9821f0001",
+    "name": "2 黃燈　60 秒",
+    "props": [
+      {
+        "p": "payload"
+      },
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "demo",
+    "payload": "{\"event\":\"sitting\",\"mode\":\"test\",\"seq\":2,\"distance_cm\":36.4,\"sit_seconds\":60,\"status\":\"已入座\",\"color\":\"yellow\"}",
+    "payloadType": "str",
+    "x": 140,
+    "y": 180,
+    "wires": [
+      [
+        "6ad7c3e9821f0009"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f000c",
+    "type": "inject",
+    "z": "6ad7c3e9821f0001",
+    "name": "3 紅燈　90 秒",
+    "props": [
+      {
+        "p": "payload"
+      },
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "demo",
+    "payload": "{\"event\":\"sitting\",\"mode\":\"test\",\"seq\":3,\"distance_cm\":35.8,\"sit_seconds\":90,\"status\":\"已入座\",\"color\":\"red\"}",
+    "payloadType": "str",
+    "x": 140,
+    "y": 240,
+    "wires": [
+      [
+        "6ad7c3e9821f0009"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f000d",
+    "type": "inject",
+    "z": "6ad7c3e9821f0001",
+    "name": "4 讀取失敗",
+    "props": [
+      {
+        "p": "payload"
+      },
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "demo",
+    "payload": "{\"event\":\"sitting\",\"mode\":\"test\",\"seq\":4,\"distance_cm\":null,\"sit_seconds\":90,\"status\":\"讀取失敗\",\"color\":\"off\"}",
+    "payloadType": "str",
+    "x": 140,
+    "y": 300,
+    "wires": [
+      [
+        "6ad7c3e9821f0009"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f000e",
+    "type": "inject",
+    "z": "6ad7c3e9821f0001",
+    "name": "5 空位　0 秒",
+    "props": [
+      {
+        "p": "payload"
+      },
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "demo",
+    "payload": "{\"event\":\"sitting\",\"mode\":\"test\",\"seq\":5,\"distance_cm\":210,\"sit_seconds\":0,\"status\":\"空位\",\"color\":\"off\"}",
+    "payloadType": "str",
+    "x": 140,
+    "y": 360,
+    "wires": [
+      [
+        "6ad7c3e9821f0009"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f000f",
+    "type": "mqtt in",
+    "z": "6ad7c3e9821f0001",
+    "name": "接收 ESP32",
+    "topic": "YOUR_ID/aita/esp32/sitting_test",
+    "qos": "0",
+    "datatype": "utf8",
+    "broker": "6ad7c3e9821f0005",
+    "nl": false,
+    "rap": false,
+    "rh": 0,
+    "inputs": 0,
+    "info": "將 YOUR_ID 換成自己的學號。編輯伺服器，在安全性頁填課堂帳密，並在連線頁勾選自動連線。正式版將 sitting_test 改為 sitting_data。",
+    "x": 140,
+    "y": 465,
+    "wires": [
+      [
+        "6ad7c3e9821f0009"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f0010",
+    "type": "comment",
+    "z": "6ad7c3e9821f0001",
+    "name": "實機｜設定學號、帳密和自動連線",
+    "info": "",
+    "x": 190,
+    "y": 530,
+    "wires": []
+  },
+  {
+    "id": "6ad7c3e9821f0009",
+    "type": "json",
+    "z": "6ad7c3e9821f0001",
+    "name": "解讀 JSON",
+    "property": "payload",
+    "action": "obj",
+    "pretty": false,
+    "x": 350,
+    "y": 260,
+    "wires": [
+      [
+        "6ad7c3e9821f0011"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f0011",
+    "type": "function",
+    "z": "6ad7c3e9821f0001",
+    "name": "檢查資料",
+    "func": "// 收到的 JSON 已經由上一個節點轉成物件。\nlet data = msg.payload\nif (data === null || typeof data !== \"object\") {\n    return null\n}\n// 略過剛訂閱時的舊訊息，以及 mqtt_test 連線測試。\nif (msg.retain === true || data.event !== \"sitting\" || typeof msg.topic !== \"string\") {\n    return null\n}\n\n// 依來源核對版本，避免把測試秒數當成正式分鐘。\nif (msg.topic === \"demo\" && data.mode === \"test\") {\n    msg.source = \"離線範例\"\n} else if (msg.topic.endsWith(\"/aita/esp32/sitting_test\") && data.mode === \"test\") {\n    msg.source = \"ESP32 測試版\"\n} else if (msg.topic.endsWith(\"/aita/esp32/sitting_data\") && data.mode === \"normal\") {\n    msg.source = \"ESP32 正式版\"\n} else {\n    return null\n}\n\nif (!Number.isSafeInteger(data.seq) || data.seq < 1) {\n    return null\n}\nif (!Number.isSafeInteger(data.sit_seconds) || data.sit_seconds < 0) {\n    return null\n}\nlet states = [\"空位\", \"確認入座中\", \"已入座\", \"確認離座中\", \"讀取失敗\"]\nlet colors = [\"off\", \"green\", \"yellow\", \"red\"]\nif (!states.includes(data.status) || !colors.includes(data.color)) {\n    return null\n}\n\n// 讀取失敗可保留計時，距離必須是 null。\nlet cm = data.distance_cm\nif (data.status === \"讀取失敗\") {\n    if (cm !== null || data.color !== \"off\") {\n        return null\n    }\n} else if (!Number.isFinite(cm) || cm < 2 || cm > 400) {\n    return null\n}\nreturn msg",
+    "outputs": 1,
+    "timeout": "0",
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "info": "篩掉連線測試、舊訊息、版本不符與無效欄位。",
+    "x": 530,
+    "y": 260,
+    "wires": [
+      [
+        "6ad7c3e9821f0012",
+        "6ad7c3e9821f0013",
+        "6ad7c3e9821f0014",
+        "6ad7c3e9821f0015",
+        "6ad7c3e9821f0016"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f0012",
+    "type": "debug",
+    "z": "6ad7c3e9821f0001",
+    "name": "查看有效資料",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 790,
+    "y": 110,
+    "wires": []
+  },
+  {
+    "id": "6ad7c3e9821f0013",
+    "type": "function",
+    "z": "6ad7c3e9821f0001",
+    "name": "準備顯示文字",
+    "func": "// 燈色由 ESP32 決定，這裡只把文字換成中文。\nlet data = msg.payload\nlet lamp = \"熄燈\"\nif (data.color === \"green\") {\n    lamp = \"綠燈\"\n} else if (data.color === \"yellow\") {\n    lamp = \"黃燈\"\n} else if (data.color === \"red\") {\n    lamp = \"紅燈\"\n}\n\n// 測試版顯示秒數，正式版把秒數換成幾分幾秒。\nlet time = data.sit_seconds + \" 秒\"\nlet rule = \"黃燈 60 秒　紅燈 90 秒\"\nif (data.mode === \"normal\") {\n    let minutes = Math.floor(data.sit_seconds / 60)\n    let seconds = data.sit_seconds % 60\n    time = minutes + \" 分 \" + seconds + \" 秒\"\n    rule = \"黃燈 60 分鐘　紅燈 90 分鐘\"\n}\n\nlet distance = \"讀取失敗\"\nif (data.distance_cm !== null) {\n    distance = data.distance_cm.toFixed(1) + \" cm\"\n}\n\n// 只把畫面需要的欄位交給兩張資訊卡。\nlet view = {}\nview.status = data.status\nview.lamp = lamp\nview.color = data.color\nview.time = time\nview.rule = rule\nview.distance = distance\nview.source = msg.source\nview.seq = data.seq\nreturn {payload: view}",
+    "outputs": 1,
+    "timeout": "0",
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "info": "只把狀態、燈色、時間、門檻、距離、來源與序號交給兩張資訊卡。",
+    "x": 790,
+    "y": 190,
+    "wires": [
+      [
+        "6ad7c3e9821f0017",
+        "6ad7c3e9821f0018"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f0017",
+    "type": "ui_template",
+    "z": "6ad7c3e9821f0001",
+    "name": "座位與燈號",
+    "group": "6ad7c3e9821f0003",
+    "order": 1,
+    "width": "6",
+    "height": "4",
+    "format": "<style>\n.sr9-seat {box-sizing:border-box; padding:16px 17px; background:#103747; color:#ffffff; border-radius:13px; height:100%; font-family:\"Microsoft JhengHei\",sans-serif;}\n.sr9-line {display:flex; align-items:center; justify-content:space-between; gap:6px;}\n.sr9-status {font-size:21px; font-weight:700;}\n.sr9-lamp {padding:5px 13px; border-radius:20px; font-size:15px; font-weight:700; white-space:nowrap;}\n.sr9-green {background:#9af4cb; color:#044732;}\n.sr9-yellow {background:#ffe48a; color:#553600;}\n.sr9-red {background:#ffb7b1; color:#711d1f;}\n.sr9-off {background:#d4e1e6; color:#254559;}\n.sr9-time {font-size:30px; font-weight:700; margin:5px 0 12px; line-height:1.15;}\n.sr9-note {color:#c0dee4; font-size:14px; margin-top:11px;}\n.sr9-rule {font-size:14px; border-top:1px solid #477080; padding-top:9px; color:#d7ebef;}\n</style>\n<div class=\"sr9-seat\">\n  <div ng-if=\"!msg.payload\">\n    <div class=\"sr9-status\">等待座位資料</div>\n    <p>在流程左側按「1 入座」，或等候 ESP32 傳來第一筆訊息。</p>\n  </div>\n  <div ng-if=\"msg.payload\">\n    <div class=\"sr9-line\">\n      <div class=\"sr9-status\">{{msg.payload.status}}</div>\n      <span class=\"sr9-lamp sr9-{{msg.payload.color}}\">{{msg.payload.lamp}}</span>\n    </div>\n    <div class=\"sr9-note\">已坐時間</div>\n    <div class=\"sr9-time\">{{msg.payload.time}}</div>\n    <div class=\"sr9-rule\">{{msg.payload.rule}}</div>\n  </div>\n</div>",
+    "storeOutMessages": false,
+    "fwdInMessages": false,
+    "resendOnRefresh": true,
+    "templateScope": "local",
+    "className": "",
+    "x": 1040,
+    "y": 160,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f0018",
+    "type": "ui_template",
+    "z": "6ad7c3e9821f0001",
+    "name": "距離與來源",
+    "group": "6ad7c3e9821f0004",
+    "order": 1,
+    "width": "6",
+    "height": "2",
+    "format": "<style>\n.sr9-range {box-sizing:border-box; height:100%; padding:10px 16px; background:#e5f5f2; color:#113e43; border-radius:12px; font-family:\"Microsoft JhengHei\",sans-serif;}\n.sr9-line2 {display:flex; align-items:center; justify-content:space-between; font-size:14px; line-height:1.5; font-weight:600;}\n.sr9-reading {font-size:26px; font-weight:700; color:#056963; line-height:1.6;}\n</style>\n<div class=\"sr9-range\">\n  <div ng-if=\"!msg.payload\">等待第一筆距離資料</div>\n  <div ng-if=\"msg.payload\">\n    <div class=\"sr9-line2\"><span>{{msg.payload.source}}</span><span>第 {{msg.payload.seq}} 筆</span></div>\n    <div class=\"sr9-line2\"><span class=\"sr9-reading\">{{msg.payload.distance}}</span><span>門檻 55 cm</span></div>\n  </div>\n</div>",
+    "storeOutMessages": false,
+    "fwdInMessages": false,
+    "resendOnRefresh": true,
+    "templateScope": "local",
+    "className": "",
+    "x": 1040,
+    "y": 220,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f0014",
+    "type": "function",
+    "z": "6ad7c3e9821f0001",
+    "name": "計算紅燈進度",
+    "func": "// 兩版收到的時間都是秒。正式版 90 分鐘等於 5400 秒。\nlet data = msg.payload\nlet limit = 90\nif (data.mode === \"normal\") {\n    limit = 90 * 60\n}\n\n// 無條件捨去小數，還沒到門檻時就不會先顯示 100%。\nlet percent = Math.floor(data.sit_seconds * 100 / limit)\nif (percent > 100) {\n    percent = 100\n}\nreturn {payload: percent}",
+    "outputs": 1,
+    "timeout": "0",
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "info": "已坐秒數除以紅燈門檻，再轉成百分比。進度上限為 100%。",
+    "x": 790,
+    "y": 290,
+    "wires": [
+      [
+        "6ad7c3e9821f0019"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f0019",
+    "type": "ui_gauge",
+    "z": "6ad7c3e9821f0001",
+    "name": "紅燈進度",
+    "group": "6ad7c3e9821f0003",
+    "order": 2,
+    "width": "6",
+    "height": "4",
+    "gtype": "gage",
+    "title": "紅燈門檻進度",
+    "label": "%",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "100",
+    "colors": [
+      "#077f82",
+      "#077f82",
+      "#077f82"
+    ],
+    "seg1": "33",
+    "seg2": "67",
+    "diff": false,
+    "className": "",
+    "x": 1040,
+    "y": 290,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f0015",
+    "type": "function",
+    "z": "6ad7c3e9821f0001",
+    "name": "取出距離",
+    "func": "// 切換範例、測試版或正式版時，先清掉上個來源的曲線。\nlet previous = context.get(\"source\")\nif (previous !== msg.source) {\n    node.send({payload: []})\n    context.set(\"source\", msg.source)\n}\n\n// 讓 null 在圖上留一個缺口，避免把讀取失敗畫成 0。\nreturn {topic: \"距離（cm）\", payload: msg.payload.distance_cm}",
+    "outputs": 1,
+    "timeout": "0",
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "info": "換來源時重畫折線，沒有有效距離時留空。",
+    "x": 790,
+    "y": 360,
+    "wires": [
+      [
+        "6ad7c3e9821f001a"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f001a",
+    "type": "ui_chart",
+    "z": "6ad7c3e9821f0001",
+    "name": "距離趨勢",
+    "group": "6ad7c3e9821f0004",
+    "order": 2,
+    "width": "6",
+    "height": "5",
+    "label": "最近 5 分鐘的距離（cm）",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "等待距離資料",
+    "dot": true,
+    "ymin": "0",
+    "ymax": "",
+    "removeOlder": "5",
+    "removeOlderPoints": "300",
+    "removeOlderUnit": "60",
+    "cutout": 0,
+    "useOneColor": true,
+    "useUTC": false,
+    "colors": [
+      "#007e82",
+      "#3177a9",
+      "#2a969b",
+      "#2c6878",
+      "#d4b05c",
+      "#63b2ab",
+      "#5979a0",
+      "#755f8d",
+      "#965564"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 1040,
+    "y": 360,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f0016",
+    "type": "function",
+    "z": "6ad7c3e9821f0001",
+    "name": "更新接收狀態",
+    "func": "// 範例是手動按鈕，沒有固定上傳間隔。reset 會取消倒數。\nif (msg.topic === \"demo\") {\n    return {payload: \"離線練習，按按鈕換下一筆\", reset: true}\n}\n// 收到實機資料時，同時更新文字並重新開始 15 秒倒數。\nreturn {payload: \"已收到 ESP32 資料\"}",
+    "outputs": 1,
+    "timeout": "0",
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "info": "只有實機訊息需要檢查時間。離線練習會取消倒數。",
+    "x": 790,
+    "y": 440,
+    "wires": [
+      [
+        "6ad7c3e9821f001b",
+        "6ad7c3e9821f001c"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f001c",
+    "type": "trigger",
+    "z": "6ad7c3e9821f0001",
+    "name": "15 秒沒更新",
+    "op1": "",
+    "op2": "15 秒無新資料，保留上筆讀值",
+    "op1type": "nul",
+    "op2type": "str",
+    "duration": "15",
+    "extend": true,
+    "overrideDelay": false,
+    "units": "s",
+    "reset": "",
+    "bytopic": "all",
+    "topic": "topic",
+    "outputs": 1,
+    "x": 940,
+    "y": 520,
+    "wires": [
+      [
+        "6ad7c3e9821f001b"
+      ]
+    ]
+  },
+  {
+    "id": "6ad7c3e9821f001b",
+    "type": "ui_text",
+    "z": "6ad7c3e9821f0001",
+    "name": "接收狀態",
+    "group": "6ad7c3e9821f0004",
+    "order": 3,
+    "width": "6",
+    "height": "1",
+    "label": "",
+    "format": "{{msg.payload}}",
+    "layout": "row-center",
+    "className": "",
+    "style": false,
+    "font": "",
+    "fontSize": 15,
+    "color": "#0a7168",
+    "x": 1130,
+    "y": 440,
+    "wires": []
+  }
+]
