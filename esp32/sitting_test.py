@@ -1,0 +1,295 @@
+"""智慧久坐提醒器｜測試版。
+
+在 Thonny 選 MicroPython (ESP32)，按 F5 執行，按 Ctrl+C 停止。
+先看 main() 裡的執行順序，再依序讀它呼叫的函式。
+對照 ESP32 講義第 70 頁測距、第 27～28 頁全彩燈、第 22～23 頁蜂鳴器。
+"""
+
+import time  # 讀取時間與等待
+
+try:
+    from machine import Pin, PWM  # Pin 控制腳位，PWM 產生蜂鳴器需要的方波
+except ImportError:
+    Pin = None  # 在一般電腦執行時，main() 會提示要切換到 ESP32
+
+
+# 1. 設定距離和時間。1 秒等於 1000 毫秒。
+SEAT_CM = 55              # 小於 55 公分才算在範圍內
+CONFIRM_MS = 5000         # 入座、離座都要連續確認 5 秒
+UNIT_MS = 1000            # 1 秒代表正式版的 1 分鐘
+YELLOW_MS = 60 * UNIT_MS  # 黃燈從第 60 個時間單位開始
+RED_MS = 90 * UNIT_MS     # 紅燈從第 90 個時間單位開始
+
+
+# 2. 量出使用者與感測器之間的距離。這一段用微秒（us）。
+def get_distance(trig, echo):
+    """用 Trig 觸發測距，讀取 Echo，回傳公分數。讀取失敗就回傳 None。"""
+    if echo.value() == 1:           # 上一次的回音還沒結束
+        return None
+
+    trig.value(0)                   # 先讓 Trig 維持低電位
+    time.sleep_us(2)                # 等 2 微秒
+    trig.value(1)                   # 送出觸發訊號
+    time.sleep_us(10)               # 維持 10 微秒
+    trig.value(0)                   # 結束觸發
+
+    # 先等 Echo 從 0 變成 1，最多等 30000 微秒（30 毫秒）。
+    now_us = time.ticks_us()                   # 現在的時間
+    timeout = time.ticks_add(now_us, 30000)    # 算出截止時間
+    while echo.value() == 0:
+        now_us = time.ticks_us()
+        left_us = time.ticks_diff(timeout, now_us)  # 還可以等多久
+        if left_us <= 0:
+            return None
+
+    # Echo 變成 1 後，記錄它維持高電位的時間。
+    start_us = time.ticks_us()
+    while echo.value() == 1:
+        now_us = time.ticks_us()
+        passed_us = time.ticks_diff(now_us, start_us)  # 已經過了多久
+        if passed_us >= 30000:
+            return None
+
+    end_us = time.ticks_us()
+    duration = time.ticks_diff(end_us, start_us)  # 超音波來回的時間
+    one_way = duration / 2                        # 除以 2 得到單程時間
+    distance = one_way / 29.1                     # 換算成公分
+
+    if distance >= 2 and distance <= 400:         # 只接受有效的測量範圍
+        return distance
+    else:
+        return None
+
+
+# 3. 用字典記住上一次的座位狀態。從這裡開始用毫秒（ms）。
+def new_state():
+    """建立並回傳一份空座位的紀錄。"""
+    state = {}
+    state["seated"] = False    # 還沒確認有人坐下
+    state["sit_ms"] = 0        # 已坐了幾毫秒
+    state["change_ms"] = None  # None 表示目前沒有在確認入座或離座
+    state["last_alarm"] = -1   # -1 表示這次入座還沒響過
+    return state
+
+
+# 4. 依照本次距離及兩次測量的時間差，更新座位狀態。
+def update_seat(state, distance, gap_ms):
+    """更新字典中的計時紀錄，回傳目前的座位狀態文字。"""
+    if distance is None:
+        state["change_ms"] = None  # 取消未完成的確認，保留已坐時間
+        return "讀取失敗"
+
+    if distance < SEAT_CM:
+        near = True           # 例如 36.3 公分，人在範圍內
+    else:
+        near = False          # 例如 55.1 公分，人在範圍外
+
+    if state["seated"] == True:
+        state["sit_ms"] = state["sit_ms"] + gap_ms  # 累加經過的毫秒數
+
+    # 本次讀值與已確認的狀態相同，表示不用再等 5 秒。
+    if near == state["seated"]:
+        state["change_ms"] = None
+        if near == True:
+            return "已入座"
+        else:
+            return "空位"
+
+    # 走到這裡，表示可能剛坐下或剛離開。
+    if state["change_ms"] is None:
+        state["change_ms"] = 0  # 第一次發現變化，從 0 開始計時
+    else:
+        state["change_ms"] = state["change_ms"] + gap_ms
+
+    if state["change_ms"] < CONFIRM_MS:
+        if near == True:
+            return "確認入座中"
+        else:
+            return "確認離座中"
+
+    # 連續滿 5 秒才正式改變狀態。
+    if near == True:
+        state["seated"] = True
+        state["sit_ms"] = state["change_ms"]  # 前面確認入座的 5 秒也算入
+        status = "已入座"
+    else:
+        state["seated"] = False
+        state["sit_ms"] = 0                   # 確認離座後才歸零
+        status = "空位"
+
+    state["change_ms"] = None
+    state["last_alarm"] = -1  # 下一次入座可以重新提醒
+    return status
+
+
+# 5. 決定要亮什麼顏色，以及這一次要響幾聲。
+def get_reminder(state, status):
+    """依據座位狀態回傳兩個值，第一個是燈色，第二個是響聲次數。"""
+    if state["seated"] == False:
+        return ("熄燈", 0)
+    if status == "讀取失敗":
+        return ("熄燈", 0)
+
+    elapsed = state["sit_ms"]
+    if elapsed >= RED_MS:                 # 先判斷紅燈，因為 90 也大於 60
+        color = "紅燈"
+        count = 3
+        red_time = elapsed - RED_MS       # 進入紅燈後已過了幾毫秒
+        units = red_time // UNIT_MS       # // 只取完整的時間單位
+        alarm = units + 1                 # 紅燈的提醒編號為 1、2、3……
+    elif elapsed >= YELLOW_MS:
+        color = "黃燈"
+        count = 1
+        alarm = 0                         # 黃燈期間一直用同一個編號
+    else:
+        return ("綠燈", 0)
+
+    if status == "確認離座中":
+        return (color, 0)                 # 先保留燈色，暫停發聲
+    if alarm == state["last_alarm"]:
+        return (color, 0)                 # 相同編號已響過，這次不用再響
+
+    state["last_alarm"] = alarm           # 記住這一組提醒的編號
+    return (color, count)
+
+
+# 6. 分別控制紅、綠、藍三隻腳。共陰極 LED 用 1 表示亮，0 表示熄滅。
+def set_led(led, color):
+    """按照指定顏色開關 RGB 的三個腳位。"""
+    red = led[0]        # GPIO23
+    green = led[1]      # GPIO22
+    blue = led[2]       # GPIO21
+
+    if color == "綠燈":
+        red.value(0)
+        green.value(1)
+    elif color == "黃燈":
+        red.value(1)    # 紅光和綠光同時亮就會混成黃光
+        green.value(1)
+    elif color == "紅燈":
+        red.value(1)
+        green.value(0)
+    else:
+        red.value(0)    # 空位或讀取失敗時熄燈
+        green.value(0)
+    blue.value(0)       # 三種提醒顏色都不需要藍光
+
+
+# 7. 讓蜂鳴器響一聲或連響三聲。
+def beep(pin, count):
+    """控制蜂鳴器，每聲響 0.1 秒，兩聲之間停 0.1 秒。"""
+    for i in range(1, count + 1):  # 如果 count 是 3，i 就依序是 1、2、3
+        sound = PWM(pin, freq=1000, duty=512)  # 1000 Hz，約 50% 工作週期
+        try:
+            time.sleep_ms(100)
+        finally:                        # 即使按下 Ctrl+C 也會停止發聲
+            sound.deinit()
+            pin.init(Pin.OUT, value=1)  # 低電位觸發的模組用高電位靜音
+
+        if i < count:                   # 最後一聲結束後不用再等
+            time.sleep_ms(100)
+
+
+# 8. 先整理每一項資料，再印到 Thonny。
+def show_result(distance, status, sit_ms, color, count):
+    """顯示距離、座位狀態、已坐時間、燈色和這一輪的響聲次數。"""
+    if distance is None:
+        cm = "--"
+    else:
+        cm = "{:.1f}".format(distance)  # 距離顯示到小數點後一位
+
+    seconds = sit_ms // 1000            # 毫秒換成完整的秒數
+    duration = str(seconds) + " 秒"
+
+    message = cm + " cm｜" + status + "｜" + duration + "｜" + color
+    if count > 0:
+        message = message + "｜響 " + str(count) + " 聲"
+    print(message)
+
+
+# 9. 主程式負責把前面的步驟串起來。
+def main():
+    """準備腳位，重複測距、計時、控制燈光和蜂鳴器。"""
+    if Pin is None:
+        print("請在 Thonny 選擇 MicroPython (ESP32) 後按 F5。")
+        return
+
+    trig = Pin(26, Pin.OUT, value=0)    # 送出超音波觸發訊號
+    echo = Pin(27, Pin.IN)              # 讀取經電阻分壓的回音訊號
+    buzzer = Pin(25, Pin.OUT, value=1)  # 蜂鳴器先保持靜音
+    red = Pin(23, Pin.OUT, value=0)
+    green = Pin(22, Pin.OUT, value=0)
+    blue = Pin(21, Pin.OUT, value=0)
+    led = [red, green, blue]            # 三個腳位依照紅、綠、藍存進串列
+
+    state = new_state()
+    last_valid = None       # 上一輪有效測距的時間
+    last_print = None       # 上一次印出資料的時間
+    last_status = ""        # 上一次印出的座位狀態
+    print("測試版｜距離小於", SEAT_CM, "cm 判為有人，Ctrl+C 停止")
+
+    try:
+        time.sleep_ms(200)  # 讓感測器先穩定
+        while True:
+            # 第一步，取得距離。感測器發生錯誤時，下一輪會再量一次。
+            try:
+                distance = get_distance(trig, echo)
+            except (OSError, ValueError):
+                distance = None
+
+            # 第二步，計算距離上一次測量經過多久。
+            now = time.ticks_ms()
+            if last_valid is None:
+                gap_ms = 0  # 第一次測量或前一次失敗時，沒有可比較的時間
+            else:
+                gap_ms = time.ticks_diff(now, last_valid)
+
+            if distance is None:
+                last_valid = None  # 下一輪跳過這段讀取失敗的時間
+            else:
+                last_valid = now   # 留給下一輪計算時間差
+
+            # 第三步，更新入座時間，再決定燈色與響聲。
+            status = update_seat(state, distance, gap_ms)
+            result = get_reminder(state, status)
+            color = result[0]      # 第一個回傳值是燈色
+            count = result[1]      # 第二個回傳值是要響幾聲
+            set_led(led, color)
+
+            # 第四步，通常每秒印一次。狀態改變或要響時就立即印出。
+            show = False
+            if last_print is None:
+                show = True        # 第一次執行
+            else:
+                wait_ms = time.ticks_diff(now, last_print)
+                if wait_ms >= 1000:
+                    show = True
+
+            if status != last_status:
+                show = True
+            if count > 0:
+                show = True
+
+            if show == True:
+                show_result(distance, status, state["sit_ms"], color, count)
+                last_print = now
+                last_status = status
+
+            # 第五步，需要提醒時才響，接著等 150 毫秒再測距。
+            if count > 0:
+                beep(buzzer, count)
+            time.sleep_ms(150)
+    finally:
+        buzzer.init(Pin.OUT, value=1)  # 程式停止時讓蜂鳴器靜音
+        trig.value(0)                  # 停止觸發超音波
+        set_led(led, "熄燈")
+
+
+# 直接按 F5 執行這份檔案時，才呼叫 main()。
+if __name__ == "__main__":
+    try:
+        main()
+    except KeyboardInterrupt:          # 使用者按下 Ctrl+C
+        print("已停止久坐提醒")
+    except (OSError, ValueError, RuntimeError) as error:
+        print("無法操作硬體，請檢查板子與接線。", error)
