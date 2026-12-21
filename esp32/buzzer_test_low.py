@@ -4,7 +4,10 @@
 拔掉 USB 後再接線。VCC 接 3.3 V，I/O 接 GPIO25，GND 接 GND。
 """
 
-from machine import Pin, PWM  # Pin 控制腳位，PWM 產生讓蜂鳴器發聲的方波
+try:
+    from machine import Pin, PWM  # Pin 控制腳位，PWM 產生讓蜂鳴器發聲的方波
+except ImportError:
+    Pin = None  # 電腦上的 Python 沒有 ESP32 的腳位模組
 import time                  # 控制發聲時間
 
 
@@ -22,7 +25,10 @@ def beep(seconds):
         pin.init(Pin.OUT, value=1)   # 將腳位恢復成高電位，保持靜音
 
 
-if __name__ == "__main__":           # 直接按 F5 時才執行下方測試
-    print("蜂鳴器測試開始，預計響 1 秒")
-    beep(1)                          # 將 1 傳給 beep() 的參數 seconds
-    print("蜂鳴器測試結束")
+if __name__ == "__main__":
+    if Pin is None:
+        print("請在 Thonny 選擇 MicroPython (ESP32) 後按 F5。")
+    else:
+        print("蜂鳴器測試開始，預計響 1 秒")
+        beep(1)                          # 將 1 傳給 beep() 的參數 seconds
+        print("蜂鳴器測試結束")

@@ -4,7 +4,10 @@
 按 F5 後依序亮紅、綠、藍、黃，每色 1 秒，重複 3 輪後熄滅。
 """
 
-from machine import Pin  # 控制 ESP32 腳位
+try:
+    from machine import Pin  # 控制 ESP32 腳位
+except ImportError:
+    Pin = None  # 電腦上的 Python 沒有 ESP32 的腳位模組
 import time              # 控制亮燈時間
 
 
@@ -56,4 +59,7 @@ def test_rgb():
 
 
 if __name__ == "__main__":
-    test_rgb()  # 直接執行這個檔案時，呼叫上方的測試函式
+    if Pin is None:
+        print("請在 Thonny 選擇 MicroPython (ESP32) 後按 F5。")
+    else:
+        test_rgb()  # 直接執行這個檔案時，呼叫上方的測試函式

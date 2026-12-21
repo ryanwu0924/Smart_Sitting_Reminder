@@ -3,12 +3,11 @@
 對照 ESP32 講義第 69、70、72 頁。用 Thonny 按 F5，量測 10 次後停止。
 """
 
-from machine import Pin  # 控制 ESP32 腳位
+try:
+    from machine import Pin  # 控制 ESP32 腳位
+except ImportError:
+    Pin = None  # 電腦上的 Python 沒有 ESP32 的腳位模組
 import time              # 計算超音波往返時間
-
-trig = Pin(26, Pin.OUT)  # GPIO26 送出觸發訊號
-echo = Pin(27, Pin.IN)   # GPIO27 接收經過電阻分壓的回音訊號
-trig.value(0)            # 先讓觸發腳維持低電位
 
 
 def get_distance(trig, echo):
@@ -50,8 +49,12 @@ def get_distance(trig, echo):
         return None
 
 
-# 按 F5 直接執行這個檔案時，從這裡開始量測。
-if __name__ == "__main__":
+def test_ultrasonic():
+    """在 ESP32 初始化腳位，連續測量 10 次距離。"""
+    trig = Pin(26, Pin.OUT)  # GPIO26 送出觸發訊號
+    echo = Pin(27, Pin.IN)   # GPIO27 接收經過電阻分壓的回音訊號
+    trig.value(0)            # 先讓觸發腳維持低電位
+
     try:
         time.sleep_ms(200)          # 等 0.2 秒，讓感測器穩定
         for i in range(1, 11):      # i 從 1 到 10
@@ -69,3 +72,10 @@ if __name__ == "__main__":
     finally:                        # 正常量完或中途停止都會執行
         trig.value(0)
         print("測距測試結束")
+
+
+if __name__ == "__main__":
+    if Pin is None:
+        print("請在 Thonny 選擇 MicroPython (ESP32) 後按 F5。")
+    else:
+        test_ultrasonic()
